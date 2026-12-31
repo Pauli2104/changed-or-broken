@@ -6,7 +6,7 @@ When an AI agent's execution traces change after an update, has its capability d
 
 Trace-based observability can reveal how an agent behaves, but behavioral divergence does not necessarily imply regression. This repository provides an empirical evaluation of that distinction across **45,800 recorded traces from three public benchmarks**, together with a margin-based statistical procedure for deciding whether to release an updated agent.
 
-The repository accompanies the manuscript *Changed or Broken? Distinguishing Behavioral Change from Capability Regression in Autonomous AI Agents* by **Pauli Otaño and Cristian Rodriguez Rivero** (manuscript in preparation).
+The repository accompanies the manuscript *Changed or Broken? Distinguishing Behavioral Change from Capability Regression in Autonomous AI Agents* by **Pauli Otaño and Cristian Rodriguez Rivero** manuscript submitted to the IEEE Transactions on Software Engineering.
 
 ## Main findings
 
