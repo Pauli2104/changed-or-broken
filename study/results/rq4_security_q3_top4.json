@@ -1,0 +1,182 @@
+{
+ "quiet|unchanged|outcome": {
+  "alarm": 0.006862745098039216,
+  "found": 0.0,
+  "n": 3060
+ },
+ "quiet|unchanged|outcome, pooled without correction": {
+  "alarm": 0.016666666666666666,
+  "found": 0.0,
+  "n": 3060
+ },
+ "quiet|unchanged|trace shift": {
+  "alarm": 0.006862745098039216,
+  "found": 0.0,
+  "n": 3060
+ },
+ "quiet|unchanged|anchored trace": {
+  "alarm": 0.004248366013071895,
+  "found": 0.0,
+  "n": 3060
+ },
+ "quiet|unchanged|outcome, then trace shift": {
+  "alarm": 0.006535947712418301,
+  "found": 0.0,
+  "n": 3060
+ },
+ "quiet|unchanged|outcome, then anchored": {
+  "alarm": 0.005555555555555556,
+  "found": 0.0,
+  "n": 3060
+ },
+ "quiet|unchanged|known location": {
+  "alarm": 0.00392156862745098,
+  "found": 0.0,
+  "n": 3060
+ },
+ "quiet|unchanged|uniform": {
+  "alarm": 0.005555555555555556,
+  "found": 0.0,
+  "n": 3060
+ },
+ "quiet|unchanged|uniform, one stage": {
+  "alarm": 0.012745098039215686,
+  "found": 0.0,
+  "n": 3060
+ },
+ "quiet|changed|outcome": {
+  "alarm": 0.9888888888888889,
+  "found": 0.9423747276688452,
+  "n": 3060
+ },
+ "quiet|changed|outcome, pooled without correction": {
+  "alarm": 0.9928104575163399,
+  "found": 0.0,
+  "n": 3060
+ },
+ "quiet|changed|trace shift": {
+  "alarm": 0.9954248366013072,
+  "found": 0.9957516339869281,
+  "n": 3060
+ },
+ "quiet|changed|anchored trace": {
+  "alarm": 0.9627450980392157,
+  "found": 0.8989106753812636,
+  "n": 3060
+ },
+ "quiet|changed|outcome, then trace shift": {
+  "alarm": 0.9944444444444445,
+  "found": 0.9852941176470589,
+  "n": 3060
+ },
+ "quiet|changed|outcome, then anchored": {
+  "alarm": 0.9918300653594772,
+  "found": 0.9685185185185184,
+  "n": 3060
+ },
+ "quiet|changed|known location": {
+  "alarm": 0.9970588235294118,
+  "found": 1.0,
+  "n": 3060
+ },
+ "quiet|changed|uniform": {
+  "alarm": 0.8565359477124183,
+  "found": 0.0,
+  "n": 3060
+ },
+ "quiet|changed|uniform, one stage": {
+  "alarm": 0.9094771241830065,
+  "found": 0.0,
+  "n": 3060
+ },
+ "busy|unchanged|outcome": {
+  "alarm": 0.006535947712418301,
+  "found": 0.0,
+  "n": 3060
+ },
+ "busy|unchanged|outcome, pooled without correction": {
+  "alarm": 0.012745098039215686,
+  "found": 0.0,
+  "n": 3060
+ },
+ "busy|unchanged|trace shift": {
+  "alarm": 0.003594771241830065,
+  "found": 0.0,
+  "n": 3060
+ },
+ "busy|unchanged|anchored trace": {
+  "alarm": 0.00522875816993464,
+  "found": 0.0,
+  "n": 3060
+ },
+ "busy|unchanged|outcome, then trace shift": {
+  "alarm": 0.00718954248366013,
+  "found": 0.0,
+  "n": 3060
+ },
+ "busy|unchanged|outcome, then anchored": {
+  "alarm": 0.006209150326797385,
+  "found": 0.0,
+  "n": 3060
+ },
+ "busy|unchanged|known location": {
+  "alarm": 0.003594771241830065,
+  "found": 0.0,
+  "n": 3060
+ },
+ "busy|unchanged|uniform": {
+  "alarm": 0.004248366013071895,
+  "found": 0.0,
+  "n": 3060
+ },
+ "busy|unchanged|uniform, one stage": {
+  "alarm": 0.01241830065359477,
+  "found": 0.0,
+  "n": 3060
+ },
+ "busy|changed|outcome": {
+  "alarm": 0.9888888888888889,
+  "found": 0.9416122004357299,
+  "n": 3060
+ },
+ "busy|changed|outcome, pooled without correction": {
+  "alarm": 0.9915032679738562,
+  "found": 0.0,
+  "n": 3060
+ },
+ "busy|changed|trace shift": {
+  "alarm": 0.8852941176470588,
+  "found": 0.5660130718954248,
+  "n": 3060
+ },
+ "busy|changed|anchored trace": {
+  "alarm": 0.9532679738562092,
+  "found": 0.7639433551198257,
+  "n": 3060
+ },
+ "busy|changed|outcome, then trace shift": {
+  "alarm": 0.9875816993464053,
+  "found": 0.9523965141612201,
+  "n": 3060
+ },
+ "busy|changed|outcome, then anchored": {
+  "alarm": 0.9866013071895425,
+  "found": 0.9482570806100219,
+  "n": 3060
+ },
+ "busy|changed|known location": {
+  "alarm": 0.9954248366013072,
+  "found": 1.0,
+  "n": 3060
+ },
+ "busy|changed|uniform": {
+  "alarm": 0.8666666666666667,
+  "found": 0.0,
+  "n": 3060
+ },
+ "busy|changed|uniform, one stage": {
+  "alarm": 0.9137254901960784,
+  "found": 0.0,
+  "n": 3060
+ }
+}

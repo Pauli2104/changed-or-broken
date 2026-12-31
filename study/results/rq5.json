@@ -1,0 +1,308 @@
+{
+ "batches": {
+  "nano-agent-Qwen_Qwen3-32B-temp0": {
+   "runs": 10,
+   "p_trace": 0.798,
+   "odd": [],
+   "p_outcome": 0.23,
+   "variance_ratio": 1.2884931036608838,
+   "passes": [
+    86,
+    78,
+    75,
+    82,
+    90,
+    84,
+    78,
+    72,
+    88,
+    85
+   ]
+  },
+  "nano-agent-Qwen_Qwen3-32B": {
+   "runs": 10,
+   "p_trace": 0.15,
+   "odd": [],
+   "p_outcome": 0.867,
+   "variance_ratio": 0.5095125955986151,
+   "passes": [
+    86,
+    80,
+    80,
+    81,
+    79,
+    75,
+    86,
+    86,
+    85,
+    81
+   ]
+  },
+  "nano-agent-agentica-org_DeepSWE-Preview": {
+   "runs": 10,
+   "p_trace": 0.427,
+   "odd": [],
+   "p_outcome": 0.082,
+   "variance_ratio": 1.7197894885424032,
+   "passes": [
+    90,
+    94,
+    95,
+    95,
+    107,
+    85,
+    93,
+    90,
+    101,
+    108
+   ]
+  },
+  "nano-agent-agentica-org_DeepSWE-Preview__temp0": {
+   "runs": 10,
+   "p_trace": 0.009,
+   "odd": [],
+   "p_outcome": 0.75,
+   "variance_ratio": 0.6511725229406664,
+   "passes": [
+    103,
+    103,
+    107,
+    105,
+    106,
+    100,
+    97,
+    104,
+    102,
+    91
+   ]
+  },
+  "nano-agent-mistral_devstral-2512": {
+   "runs": 10,
+   "p_trace": 0.001,
+   "odd": [
+    5
+   ],
+   "p_outcome": 0.468,
+   "variance_ratio": 0.9619415465504227,
+   "passes": [
+    322,
+    325,
+    317,
+    318,
+    309,
+    309,
+    321,
+    321,
+    313,
+    322
+   ]
+  },
+  "nano-agent-mistral_devstral-2512__temp0": {
+   "runs": 10,
+   "p_trace": 0.001,
+   "odd": [
+    9
+   ],
+   "p_outcome": 0.037,
+   "variance_ratio": 1.9249532726006788,
+   "passes": [
+    318,
+    333,
+    325,
+    324,
+    316,
+    320,
+    316,
+    312,
+    324,
+    303
+   ]
+  },
+  "r2e-gym-Qwen_Qwen3-32B": {
+   "runs": 3,
+   "p_trace": 0.793,
+   "odd": [],
+   "p_outcome": 0.348,
+   "variance_ratio": 1.122090059980305,
+   "passes": [
+    128,
+    121,
+    118,
+    132,
+    121,
+    112,
+    115,
+    120,
+    121,
+    107
+   ]
+  },
+  "r2e-gym-Qwen_Qwen3-32B__temp0": {
+   "runs": 3,
+   "p_trace": 0.635,
+   "odd": [],
+   "p_outcome": 0.075,
+   "variance_ratio": 1.7440937121617435,
+   "passes": [
+    117,
+    108,
+    99,
+    102,
+    117,
+    104,
+    108,
+    114,
+    121,
+    126
+   ]
+  },
+  "r2e-gym-agentica-org__DeepSWE-preview": {
+   "runs": 3,
+   "p_trace": 0.883,
+   "odd": [],
+   "p_outcome": 0.218,
+   "variance_ratio": 1.3247882607446195,
+   "passes": [
+    158,
+    173,
+    174,
+    185,
+    180,
+    171,
+    166,
+    168,
+    178,
+    169
+   ]
+  },
+  "r2e-gym-agentica-org__DeepSWE-preview__temp0": {
+   "runs": 3,
+   "p_trace": 0.339,
+   "odd": [],
+   "p_outcome": 0.866,
+   "variance_ratio": 0.5055507908511643,
+   "passes": [
+    157,
+    156,
+    154,
+    161,
+    160,
+    158,
+    162,
+    158,
+    159,
+    144
+   ]
+  },
+  "r2e-gym-mistral_devstral-2512": {
+   "runs": 3,
+   "p_trace": 0.745,
+   "odd": [],
+   "p_outcome": 0.455,
+   "variance_ratio": 0.9648535594060356,
+   "passes": [
+    172,
+    184,
+    179,
+    169,
+    171,
+    177,
+    170,
+    161,
+    179,
+    185
+   ]
+  },
+  "r2e-gym-mistral_devstral-2512__temp0": {
+   "runs": 3,
+   "p_trace": 0.462,
+   "odd": [],
+   "p_outcome": 0.263,
+   "variance_ratio": 1.2340151096370005,
+   "passes": [
+    170,
+    160,
+    175,
+    184,
+    173,
+    183,
+    184,
+    173,
+    177,
+    189
+   ]
+  }
+ },
+ "whole_run_test": [
+  {
+   "a": "nano-agent-Qwen_Qwen3-32B",
+   "b": "nano-agent-Qwen_Qwen3-32B-temp0",
+   "drop": 0.00020000000000000573,
+   "p_all_runs": 0.001,
+   "alarm_5v5": 1.0,
+   "task_test_5v5_without_odd": 1.0,
+   "p_without_odd": 0.001
+  },
+  {
+   "a": "nano-agent-agentica-org_DeepSWE-Preview",
+   "b": "nano-agent-agentica-org_DeepSWE-Preview__temp0",
+   "drop": -0.01200000000000001,
+   "p_all_runs": 0.001,
+   "alarm_5v5": 1.0,
+   "task_test_5v5_without_odd": 1.0,
+   "p_without_odd": 0.001
+  },
+  {
+   "a": "nano-agent-mistral_devstral-2512",
+   "b": "nano-agent-mistral_devstral-2512__temp0",
+   "drop": -0.0028000000000000247,
+   "p_all_runs": 0.027,
+   "alarm_5v5": 0.36666666666666664,
+   "task_test_5v5_without_odd": 0.9,
+   "p_without_odd": 0.001
+  }
+ ],
+ "unchanged_whole_run": {
+  "nano-agent-Qwen_Qwen3-32B-temp0": {
+   "whole_run_test": 0.06,
+   "task_test_4v4": 0.02,
+   "task_test_4v4_without_odd": 0.0,
+   "odd": []
+  },
+  "nano-agent-Qwen_Qwen3-32B": {
+   "whole_run_test": 0.07,
+   "task_test_4v4": 0.11,
+   "task_test_4v4_without_odd": 0.14,
+   "odd": []
+  },
+  "nano-agent-agentica-org_DeepSWE-Preview": {
+   "whole_run_test": 0.02,
+   "task_test_4v4": 0.05,
+   "task_test_4v4_without_odd": 0.06,
+   "odd": []
+  },
+  "nano-agent-agentica-org_DeepSWE-Preview__temp0": {
+   "whole_run_test": 0.03,
+   "task_test_4v4": 0.17,
+   "task_test_4v4_without_odd": 0.23,
+   "odd": []
+  },
+  "nano-agent-mistral_devstral-2512": {
+   "whole_run_test": 0.04,
+   "task_test_4v4": 0.36,
+   "task_test_4v4_without_odd": 0.1,
+   "odd": [
+    5
+   ]
+  },
+  "nano-agent-mistral_devstral-2512__temp0": {
+   "whole_run_test": 0.02,
+   "task_test_4v4": 0.62,
+   "task_test_4v4_without_odd": 0.14,
+   "odd": [
+    9
+   ]
+  }
+ },
+ "without_odd_batches": []
+}

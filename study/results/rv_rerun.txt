@@ -1,0 +1,25 @@
+{'two stages': {'alarm': 0.06972527472527473, 'cases': 273, 'se': 0.0021398024625545646}, 'one stage': {'alarm': 0.019633699633699632, 'cases': 273, 'se': 0.0021398024625545646}}
+quiet|unchanged|outcome                  4.5 [1.5-8.8] pairs 10
+quiet|unchanged|trace shift              4.2 [2.5-6.8] pairs 10
+quiet|unchanged|anchored trace           4.2 [2.5-6.7] pairs 10
+quiet|unchanged|known location           5.0 [0.8-9.7] pairs 10
+quiet|unchanged|uniform, one stage       6.0 [1.2-12.0] pairs 10
+quiet|changed|outcome                    63.7 [26.2-81.2] pairs 10
+quiet|changed|trace shift                77.0 [7.5-97.5] pairs 10
+quiet|changed|anchored trace             71.0 [25.0-90.6] pairs 10
+quiet|changed|known location             93.2 [78.8-99.0] pairs 10
+quiet|changed|uniform, one stage         22.5 [11.1-36.3] pairs 10
+busy|unchanged|outcome                   2.5 [0.0-5.0] pairs 10
+busy|unchanged|trace shift               3.2 [0.0-7.5] pairs 10
+busy|unchanged|anchored trace            4.5 [1.7-8.0] pairs 10
+busy|unchanged|known location            3.5 [0.0-7.3] pairs 10
+busy|unchanged|uniform, one stage        3.3 [0.0-6.9] pairs 10
+busy|changed|outcome                     64.8 [25.0-80.5] pairs 10
+busy|changed|trace shift                 22.5 [5.8-31.9] pairs 10
+busy|changed|anchored trace              69.5 [12.5-88.5] pairs 10
+busy|changed|known location              94.0 [75.8-99.8] pairs 10
+busy|changed|uniform, one stage          23.5 [6.7-33.0] pairs 10
+
+real	0m26.772s
+user	0m0.077s
+sys	0m0.186s

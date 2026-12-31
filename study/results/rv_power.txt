@@ -1,0 +1,67 @@
+reference            power at 30: 0.877  runs for 80%: 24.1
+loss 5               power at 30: 0.393  runs for 80%: 89.7
+loss 15              power at 30: 0.996  runs for 80%: 12.0
+loss 20              power at 30: 1.000  runs for 80%: 7.5
+baseline 0.3         power at 30: 0.861  runs for 80%: 25.0
+baseline 0.5         power at 30: 0.767  runs for 80%: 33.1
+baseline 0.7         power at 30: 0.801  runs for 80%: 29.9
+baseline 0.9         power at 30: 0.956  runs for 80%: 17.3
+scenarios 5          power at 30: 0.475  runs for 80%: 67.3
+scenarios 10         power at 30: 0.767  runs for 80%: 33.5
+scenarios 20         power at 30: 0.968  runs for 80%: 16.4
+scenarios 40         power at 30: 1.000  runs for 80%: 8.6
+spread evenly        power at 30: 0.882  runs for 80%: 23.8
+in two scenarios     power at 30: 0.848  runs for 80%: 26.2
+in one scenario      power at 30: 0.880  runs for 80%: 24.6
+dependence 0.25      power at 30: 0.851  runs for 80%: 25.5
+dependence 0.5       power at 30: 0.845  runs for 80%: 27.2
+dependence 1         power at 30: 0.786  runs for 80%: 31.7
+level 0.01           power at 30: 0.683  runs for 80%: 38.4
+level 0.1            power at 30: 0.941  runs for 80%: 18.2
+concentrated {'two': 6, 'one': 1}
+false_alarm_dependent {0.25: 0.04766666666666666, 0.5: 0.06433333333333333, 1.0: 0.11244444444444446, 0: 0.039999999999999994}
+posterior {'mean': 0.8757083333333333, 'lo': 0.8266666666666667, 'hi': 0.92, 'n': 400}
+by_pair {'2-0': 0.896, '5-0': 0.872, '5-1': 0.8755, '5-3': 0.8715, '5-4': 0.8685}
+hidden_summary {'BH': {'comparisons': 15, 'found': 6, 'by_chance': 0.355, 'losses': [-0.42, -0.42, -0.42, -0.4, -0.36, -0.32, -0.3, -0.3]}, 'Holm': {'comparisons': 15, 'found': 6, 'by_chance': 0.353, 'losses': [-0.42, -0.42, -0.42, -0.4, -0.36, -0.32, -0.3, -0.3]}, 'global first, then Holm': {'comparisons': 15, 'found': 0, 'by_chance': 0.082, 'losses': []}, 'split level': {'comparisons': 15, 'found': 6, 'by_chance': 0.17250000000000001, 'losses': [-0.42, -0.42, -0.42, -0.4, -0.36, -0.32, -0.3, -0.3]}}
+release 0|5 {'regression': 0.0008333333333333334, 'passed': 0.48425925925925917, 'pairs': 18}
+release 0|10 {'regression': 9.25925925925926e-05, 'passed': 0.7525925925925925, 'pairs': 18}
+release 0|20 {'regression': 0.0, 'passed': 0.9156481481481481, 'pairs': 18}
+release 0|30 {'regression': 0.0, 'passed': 0.9678703703703704, 'pairs': 18}
+release 0|50 {'regression': 0.0, 'passed': 0.9949999999999998, 'pairs': 18}
+release 5|5 {'regression': 0.003355855855855857, 'passed': 0.11961711711711714, 'pairs': 74}
+release 5|10 {'regression': 0.002297297297297297, 'passed': 0.3391216216216216, 'pairs': 74}
+release 5|20 {'regression': 0.0004954954954954954, 'passed': 0.6204954954954955, 'pairs': 74}
+release 5|30 {'regression': 0.00022522522522522523, 'passed': 0.7478828828828828, 'pairs': 74}
+release 5|50 {'regression': 2.2522522522522523e-05, 'passed': 0.8751576576576575, 'pairs': 74}
+release 10|5 {'regression': 0.023203124999999998, 'passed': 0.02088541666666667, 'pairs': 64}
+release 10|10 {'regression': 0.029843750000000002, 'passed': 0.03091145833333334, 'pairs': 64}
+release 10|20 {'regression': 0.036302083333333325, 'passed': 0.04059895833333334, 'pairs': 64}
+release 10|30 {'regression': 0.03848958333333334, 'passed': 0.04317708333333333, 'pairs': 64}
+release 10|50 {'regression': 0.04088541666666666, 'passed': 0.04515625, 'pairs': 64}
+release 15|5 {'regression': 0.14242138364779874, 'passed': 0.002955974842767295, 'pairs': 53}
+release 15|10 {'regression': 0.3045911949685534, 'passed': 0.0013207547169811315, 'pairs': 53}
+release 15|20 {'regression': 0.5561635220125785, 'passed': 0.00022012578616352203, 'pairs': 53}
+release 15|30 {'regression': 0.7159433962264151, 'passed': 0.00022012578616352203, 'pairs': 53}
+release 15|50 {'regression': 0.8794654088050314, 'passed': 0.0, 'pairs': 53}
+release 20|5 {'regression': 0.438265306122449, 'passed': 0.00017006802721088434, 'pairs': 49}
+release 20|10 {'regression': 0.7740816326530611, 'passed': 0.0, 'pairs': 49}
+release 20|20 {'regression': 0.9579591836734692, 'passed': 0.0, 'pairs': 49}
+release 20|30 {'regression': 0.9913605442176873, 'passed': 0.0, 'pairs': 49}
+release 20|50 {'regression': 0.9995238095238097, 'passed': 0.0, 'pairs': 49}
+release 25|5 {'regression': 0.7586585365853659, 'passed': 0.0, 'pairs': 41}
+release 25|10 {'regression': 0.9676422764227643, 'passed': 0.0, 'pairs': 41}
+release 25|20 {'regression': 0.9993089430894312, 'passed': 0.0, 'pairs': 41}
+release 25|30 {'regression': 1.0, 'passed': 0.0, 'pairs': 41}
+release 25|50 {'regression': 1.0, 'passed': 0.0, 'pairs': 41}
+release 30|5 {'regression': 0.9370370370370369, 'passed': 0.0, 'pairs': 36}
+release 30|10 {'regression': 0.9981481481481485, 'passed': 0.0, 'pairs': 36}
+release 30|20 {'regression': 1.0, 'passed': 0.0, 'pairs': 36}
+release 30|30 {'regression': 1.0, 'passed': 0.0, 'pairs': 36}
+release 30|50 {'regression': 1.0, 'passed': 0.0, 'pairs': 36}
+20 {"BH": {"null": 0.015111111111111112, "mixed": 0.036000000000000004, "power30": 0.22948000000000005, "power30_hidden": 0.22518000000000002, "null_worst": 0.018666666666666668}, "Holm": {"null": 0.014944444444444446, "mixed": 0.015333333333333336, "power30": 0.22818000000000002, "power30_hidden": 0.22478000000000006, "null_worst": 0.018666666666666668}, "global first, then Holm": {"null": 0.0032777777777777775, "mixed": 0.015333333333333336, "power30": 0.05824, "power30_hidden": 0.008600000000000002, "null_worst": 0.004333333333333333}, "split level": {"null": 0.0057777777777777775, "mixed": 0.0045, "power30": 0.14646, "power30_hidden": 0.14394, "null_worst": 0.007333333333333333}}
+30 {"BH": {"null": 0.016388888888888887, "mixed": 0.05316666666666667, "power30": 0.42128, "power30_hidden": 0.42022, "null_worst": 0.02033333333333333}, "Holm": {"null": 0.01611111111111111, "mixed": 0.013166666666666665, "power30": 0.41818, "power30_hidden": 0.41952, "null_worst": 0.019666666666666666}, "global first, then Holm": {"null": 0.0034444444444444444, "mixed": 0.013166666666666665, "power30": 0.1148, "power30_hidden": 0.00994, "null_worst": 0.004666666666666667}, "split level": {"null": 0.008944444444444444, "mixed": 0.005166666666666667, "power30": 0.35092, "power30_hidden": 0.35338, "null_worst": 0.010333333333333333}}
+50 {"BH": {"null": 0.023277777777777776, "mixed": 0.06083333333333333, "power30": 0.7393, "power30_hidden": 0.7328200000000001, "null_worst": 0.029333333333333333}, "Holm": {"null": 0.023055555555555555, "mixed": 0.017499999999999998, "power30": 0.7365599999999998, "power30_hidden": 0.7323800000000001, "null_worst": 0.028666666666666667}, "global first, then Holm": {"null": 0.005111111111111111, "mixed": 0.017499999999999998, "power30": 0.2413, "power30_hidden": 0.00958, "null_worst": 0.006666666666666667}, "split level": {"null": 0.011666666666666665, "mixed": 0.007333333333333333, "power30": 0.6674799999999999, "power30_hidden": 0.6623, "null_worst": 0.015}}
+
+real	0m34.701s
+user	0m0.061s
+sys	0m0.202s

@@ -1,0 +1,206 @@
+{
+ "nano-agent-Qwen_Qwen3-32B-temp0": {
+  "p_order_outcome": 0.8091,
+  "passes": [
+   86,
+   78,
+   75,
+   82,
+   90,
+   84,
+   78,
+   72,
+   88,
+   85
+  ],
+  "p_shared_outcome": 0.235,
+  "p_order_trace": 0.0228,
+  "p_neighbours_trace": 0.3171
+ },
+ "nano-agent-Qwen_Qwen3-32B": {
+  "p_order_outcome": 0.6889,
+  "passes": [
+   86,
+   80,
+   80,
+   81,
+   79,
+   75,
+   86,
+   86,
+   85,
+   81
+  ],
+  "p_shared_outcome": 0.869,
+  "p_order_trace": 0.0126,
+  "p_neighbours_trace": 0.0722
+ },
+ "nano-agent-agentica-org_DeepSWE-Preview": {
+  "p_order_outcome": 0.2658,
+  "passes": [
+   90,
+   94,
+   95,
+   95,
+   107,
+   85,
+   93,
+   90,
+   101,
+   108
+  ],
+  "p_shared_outcome": 0.073,
+  "p_order_trace": 0.7508,
+  "p_neighbours_trace": 0.9957
+ },
+ "nano-agent-agentica-org_DeepSWE-Preview__temp0": {
+  "p_order_outcome": 0.0566,
+  "passes": [
+   103,
+   103,
+   107,
+   105,
+   106,
+   100,
+   97,
+   104,
+   102,
+   91
+  ],
+  "p_shared_outcome": 0.749,
+  "p_order_trace": 0.6936,
+  "p_neighbours_trace": 0.5349
+ },
+ "nano-agent-mistral_devstral-2512": {
+  "p_order_outcome": 0.607,
+  "passes": [
+   322,
+   325,
+   317,
+   318,
+   309,
+   309,
+   321,
+   321,
+   313,
+   322
+  ],
+  "p_shared_outcome": 0.439,
+  "p_order_trace": 0.5966,
+  "p_neighbours_trace": 0.065
+ },
+ "nano-agent-mistral_devstral-2512__temp0": {
+  "p_order_outcome": 0.0473,
+  "passes": [
+   318,
+   333,
+   325,
+   324,
+   316,
+   320,
+   316,
+   312,
+   324,
+   303
+  ],
+  "p_shared_outcome": 0.033,
+  "p_order_trace": 0.012,
+  "p_neighbours_trace": 0.0392
+ },
+ "r2e-gym-Qwen_Qwen3-32B": {
+  "p_order_outcome": 0.0632,
+  "passes": [
+   128,
+   121,
+   118,
+   132,
+   121,
+   112,
+   115,
+   120,
+   121,
+   107
+  ],
+  "p_shared_outcome": 0.328
+ },
+ "r2e-gym-Qwen_Qwen3-32B__temp0": {
+  "p_order_outcome": 0.1178,
+  "passes": [
+   117,
+   108,
+   99,
+   102,
+   117,
+   104,
+   108,
+   114,
+   121,
+   126
+  ],
+  "p_shared_outcome": 0.077
+ },
+ "r2e-gym-agentica-org__DeepSWE-preview": {
+  "p_order_outcome": 0.8115,
+  "passes": [
+   158,
+   173,
+   174,
+   185,
+   180,
+   171,
+   166,
+   168,
+   178,
+   169
+  ],
+  "p_shared_outcome": 0.235
+ },
+ "r2e-gym-agentica-org__DeepSWE-preview__temp0": {
+  "p_order_outcome": 0.5099,
+  "passes": [
+   157,
+   156,
+   154,
+   161,
+   160,
+   158,
+   162,
+   158,
+   159,
+   144
+  ],
+  "p_shared_outcome": 0.839
+ },
+ "r2e-gym-mistral_devstral-2512": {
+  "p_order_outcome": 1.0,
+  "passes": [
+   172,
+   184,
+   179,
+   169,
+   171,
+   177,
+   170,
+   161,
+   179,
+   185
+  ],
+  "p_shared_outcome": 0.481
+ },
+ "r2e-gym-mistral_devstral-2512__temp0": {
+  "p_order_outcome": 0.0548,
+  "passes": [
+   170,
+   160,
+   175,
+   184,
+   173,
+   183,
+   184,
+   173,
+   177,
+   189
+  ],
+  "p_shared_outcome": 0.291
+ }
+}

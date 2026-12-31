@@ -1,0 +1,1517 @@
+[
+ {
+  "expr": "p(sr['same outcome|0.5'][ST+C]['est'])",
+  "text": "83.8",
+  "context": "iling, trace tests alarmed in 83.8\\%, 87.5\\% and 100.0"
+ },
+ {
+  "expr": "p(nr['same outcome|0.5'][WR+C]['est'])",
+  "text": "87.5",
+  "context": "race tests alarmed in 83.8\\%, 87.5\\% and 100.0\\% of co"
+ },
+ {
+  "expr": "p(ta('same outcome',ST))",
+  "text": "100.0",
+  "context": "alarmed in 83.8\\%, 87.5\\% and 100.0\\% of comparisons in"
+ },
+ {
+  "expr": "p(max(sr['same outcome|0.5'][OU+C]['est'],nr['same outcome|0.5'][OU+C]['est'],ta('same outcome',OU)))",
+  "text": "1.7",
+  "context": "nd an outcome test in at most 1.7\\%. In matched sampl"
+ },
+ {
+  "expr": "p(rk(T2,'unacceptable','released'))",
+  "text": "0.2",
+  "context": "curity benchmark, it released 0.2\\% of unacceptable a"
+ },
+ {
+  "expr": "p(rk(T2,'acceptable','blocked'))",
+  "text": "0.0",
+  "context": "% of unacceptable and blocked 0.0\\% of acceptable can"
+ },
+ {
+  "expr": "p(rk(T2,'all','inconclusive'))",
+  "text": "34.8",
+  "context": "ceptable candidates, but left 34.8\\% undecided and nee"
+ },
+ {
+  "expr": "'%.1f'%(rk(T2,'all','runs')/rk(O2,'all','runs'))",
+  "text": "2.3",
+  "context": "t 34.8\\% undecided and needed 2.3 times the runs of o"
+ },
+ {
+  "expr": "LS['unique']",
+  "text": "172",
+  "context": " 60 newest results per query (172 distinct papers) an"
+ },
+ {
+  "expr": "p(max(v for k,v in V2['size'].items() if 'one of' not in k))",
+  "text": "4.9",
+  "context": "a rejection probability above 4.9\\% at the 5\\% level."
+ },
+ {
+  "expr": "p(RR['average_unchanged']['two stages']['alarm'])",
+  "text": "7.0",
+  "context": "the two-stage test alarmed in 7.0\\% of simulated case"
+ },
+ {
+  "expr": "'%.0f'%(100*S2['matched']['loss'])",
+  "text": "10",
+  "context": "e second arm thus has exactly 10 points (security), "
+ },
+ {
+  "expr": "'%.0f'%(100*N2['matched']['loss'])",
+  "text": "3",
+  "context": "exactly 10 points (security), 3 points (coding) or "
+ },
+ {
+  "expr": "'%.0f'%(100*TA['matched']['loss'])",
+  "text": "5",
+  "context": "curity), 3 points (coding) or 5 points (customer se"
+ },
+ {
+  "expr": "S2['matched']['pairs']",
+  "text": "48",
+  "context": " attempted samples. This left 48 of 58 security pair"
+ },
+ {
+  "expr": "S2['matched']['pairs']+S2['matched']['pairs_without_enough_donors']",
+  "text": "58",
+  "context": "pted samples. This left 48 of 58 security pairs and "
+ },
+ {
+  "expr": "N2['matched']['pairs']",
+  "text": "4",
+  "context": "t 48 of 58 security pairs and 4 of 10 coding pairs."
+ },
+ {
+  "expr": "N2['matched']['pairs']+N2['matched']['pairs_without_enough_donors']",
+  "text": "10",
+  "context": "of 58 security pairs and 4 of 10 coding pairs. For c"
+ },
+ {
+  "expr": "e(US['score'])",
+  "text": "41.3\\% [31--48]",
+  "context": "t scored lower than itself in 41.3\\% [31--48] of comparisons, and"
+ },
+ {
+  "expr": "e(US['tolerance'])",
+  "text": "18.6\\% [11--25]",
+  "context": "erance of 5 points still left 18.6\\% [11--25]. The rule ``no scen"
+ },
+ {
+  "expr": "e(US['new_failure'])",
+  "text": "43.9\\% [24--64]",
+  "context": "ail'' raised a false alarm in 43.9\\% [24--64] for security and in"
+ },
+ {
+  "expr": "e(US['stratified'])",
+  "text": "1.6\\% [1--3]",
+  "context": ". The outcome test alarmed in 1.6\\% [1--3] (security) and 5.5\\"
+ },
+ {
+  "expr": "e(UC['stratified'])",
+  "text": "5.5\\% [3--8]",
+  "context": "n 1.6\\% [1--3] (security) and 5.5\\% [3--8] (coding) of compari"
+ },
+ {
+  "expr": "e(US['trace_within'])",
+  "text": "4.5\\% [4--5]",
+  "context": " its level for security, with 4.5\\% [4--5], but alarmed in 25."
+ },
+ {
+  "expr": "e(UC['trace_paired'])",
+  "text": "25.0\\% [9--46]",
+  "context": " 4.5\\% [4--5], but alarmed in 25.0\\% [9--46] of comparisons of u"
+ },
+ {
+  "expr": "p(UC['trace_paired']['worst'])",
+  "text": "76.0",
+  "context": "nchanged coding agents and in 76.0\\% for the worst set"
+ },
+ {
+  "expr": "min(wr())",
+  "text": "2",
+  "context": "changed settings were between 2\\% and 7\\%. It is no"
+ },
+ {
+  "expr": "max(wr())",
+  "text": "7",
+  "context": "settings were between 2\\% and 7\\%. It is no general"
+ },
+ {
+  "expr": "p(max(v['mean'] for v in S2['unchanged, model left out'].values()))",
+  "text": "3.2",
+  "context": "ity agents stayed at or below 3.2\\%, but single versi"
+ },
+ {
+  "expr": "p(max(v['worst'] for v in S2['unchanged, model left out'].values()))",
+  "text": "10.0",
+  "context": ", but single versions reached 10.0\\%. In coding, trace"
+ },
+ {
+  "expr": "p(N2['unchanged, model left out'][ST]['worst'])",
+  "text": "55.6",
+  "context": " coding, trace alarms reached 55.6\\% (stratified) and "
+ },
+ {
+  "expr": "p(N2['unchanged, model left out'][WR]['worst'])",
+  "text": "52.4",
+  "context": "ached 55.6\\% (stratified) and 52.4\\% (whole-run) for o"
+ },
+ {
+  "expr": "p(NA('nano','acceptable')[ST+C]['est'])",
+  "text": "85.3",
+  "context": "ibrated trace test alarmed in 85.3\\% of the acceptable"
+ },
+ {
+  "expr": "a(S['auc'][ST]['loss, established'])",
+  "text": "0.55 [0.46--0.65]",
+  "context": "om other changes: the AUC was 0.55 [0.46--0.65] for security and 0."
+ },
+ {
+  "expr": "a(N['auc'][WR]['loss, established'])",
+  "text": "0.75 [0.18--0.86]",
+  "context": "[0.46--0.65] for security and 0.75 [0.18--0.86] for nano-agent (Sec"
+ },
+ {
+  "expr": "p(sr['same outcome|0.5']['replaced']['est'])",
+  "text": "34.3",
+  "context": "lf of the runs were selected, 34.3\\% (security) and 34"
+ },
+ {
+  "expr": "p(nr['same outcome|0.5']['replaced']['est'])",
+  "text": "34.5",
+  "context": "lected, 34.3\\% (security) and 34.5\\% (coding) could be"
+ },
+ {
+  "expr": "e(sr['same outcome|0.5'][ST+C])",
+  "text": "83.8\\% [70--95]",
+  "context": "ed trace test then alarmed in 83.8\\% [70--95] of security compari"
+ },
+ {
+  "expr": "e(nr['same outcome|0.5'][WR+C])",
+  "text": "87.5\\% [55--100]",
+  "context": "ons and the whole-run test in 87.5\\% [55--100] of coding compariso"
+ },
+ {
+  "expr": "p(sr['same outcome|0.5'][OU+C]['est'])",
+  "text": "1.3",
+  "context": ". The outcome test alarmed in 1.3\\% and 1.7\\%. The fi"
+ },
+ {
+  "expr": "p(nr['same outcome|0.5'][OU+C]['est'])",
+  "text": "1.7",
+  "context": "ome test alarmed in 1.3\\% and 1.7\\%. The fingerprint "
+ },
+ {
+  "expr": "e(sr['same outcome|0.5'][FP+C])",
+  "text": "82.0\\% [69--93]",
+  "context": "\\%. The fingerprint test gave 82.0\\% [69--93], so the result does"
+ },
+ {
+  "expr": "e(H2(S2,'same outcome',ST,MA)['alarm'])",
+  "text": "84.5\\% [71--95]",
+  "context": "ls only, the trace rates were 84.5\\% [71--95] and 89.6\\% [67--100"
+ },
+ {
+  "expr": "e(H2(N2,'same outcome',WR,MA)['alarm'])",
+  "text": "89.6\\% [67--100]",
+  "context": "ates were 84.5\\% [71--95] and 89.6\\% [67--100]. For coding, part o"
+ },
+ {
+  "expr": "p(H2(N2,'same outcome',WR,MA)['false_alarm']['est'])",
+  "text": "13.0",
+  "context": "e false alarms on $A$ itself, 13.0\\% on average. At th"
+ },
+ {
+  "expr": "p(S2['curves'][ST]['at 5%|same outcome|0.5'])",
+  "text": "87.8",
+  "context": "f 5\\%, trace tests alarmed in 87.8\\% and 88.3\\% of the"
+ },
+ {
+  "expr": "p(N2['curves'][WR]['at 5%|same outcome|0.5'])",
+  "text": "88.3",
+  "context": "e tests alarmed in 87.8\\% and 88.3\\% of the comparison"
+ },
+ {
+  "expr": "p(S2['curves'][OU]['at 5%|same outcome|0.5'])",
+  "text": "5.1",
+  "context": "utcomes, and outcome tests in 5.1\\% and 8.0\\%. The or"
+ },
+ {
+  "expr": "p(N2['curves'][OU]['at 5%|same outcome|0.5'])",
+  "text": "8.0",
+  "context": "nd outcome tests in 5.1\\% and 8.0\\%. The order is the"
+ },
+ {
+  "expr": "S2['matched']['pairs']",
+  "text": "48",
+  "context": " \\multicolumn{3}{c}{Security, 48 pairs, loss 10 poin"
+ },
+ {
+  "expr": "'%.0f'%(100*S2['matched']['loss'])",
+  "text": "10",
+  "context": "}{c}{Security, 48 pairs, loss 10 points} & \\multicol"
+ },
+ {
+  "expr": "N2['matched']['pairs']",
+  "text": "4",
+  "context": " & \\multicolumn{3}{c}{Coding, 4 pairs, 3 points} & "
+ },
+ {
+  "expr": "'%.0f'%(100*N2['matched']['loss'])",
+  "text": "3",
+  "context": "column{3}{c}{Coding, 4 pairs, 3 points} & \\multicol"
+ },
+ {
+  "expr": "TA['matched']['pairs']",
+  "text": "12",
+  "context": "& \\multicolumn{3}{c}{Service, 12 pairs, 5 points}\\\\\n"
+ },
+ {
+  "expr": "'%.0f'%(100*TA['matched']['loss'])",
+  "text": "5",
+  "context": "lumn{3}{c}{Service, 12 pairs, 5 points}\\\\\n\t\tDetecto"
+ },
+ {
+  "expr": "matched3()",
+  "text": "\t\tStratified trace & 87.8 & 86.1 & 0.49 [0.47--0.50] & 100.0 & 100.0 & 0.52 & 100.0 & 100.0 & 0.50\\\\\n\t\tPooled trace & 89.3 & 88.9 & 0.50 [0.49--0.51] & 100.0 & 100.0 & 0.48 & 100.0 & 100.0 & 0.50\\\\\n\t\tFingerprint & 82.1 & 81.0 & 0.50 [0.49--0.51] & -- & -- & -- & -- & -- & --\\\\\n\t\tWhole-run trace & -- & -- & -- & 100.0 & 100.0 & 0.48 & -- & -- & --\\\\\n\t\tAnchored trace & 47.3 & 70.1 & 0.61 [0.55--0.76] & 100.0 & 100.0 & 0.52 & 28.6 & 29.4 & 0.52\\\\\n\t\tOutcome test & 0.5 & 62.9 & 0.96 [0.89--0.99] & 5.0 & 95.0 & 0.99 & 0.0 & 88.6 & 0.99\\\\",
+  "context": "ept & loss & AUC\\\\\n\t\t\\midrule\n\t\tStratified trace & 87.8 & 86.1 & 0.49 [0.47--0.50] & 100.0 & 100.0 & 0.52 & 100.0 & 100.0 & 0.50\\\\\n\t\tPooled trace & 89.3 & 88.9 & 0.50 [0.49--0.51] & 100.0 & 100.0 & 0.48 & 100.0 & 100.0 & 0.50\\\\\n\t\tFingerprint & 82.1 & 81.0 & 0.50 [0.49--0.51] & -- & -- & -- & -- & -- & --\\\\\n\t\tWhole-run trace & -- & -- & -- & 100.0 & 100.0 & 0.48 & -- & -- & --\\\\\n\t\tAnchored trace & 47.3 & 70.1 & 0.61 [0.55--0.76] & 100.0 & 100.0 & 0.52 & 28.6 & 29.4 & 0.52\\\\\n\t\tOutcome test & 0.5 & 62.9 & 0.96 [0.89--0.99] & 5.0 & 95.0 & 0.99 & 0.0 & 88.6 & 0.99\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "p(S2['matched']['replaced'])",
+  "text": "34.0",
+  "context": "sions. Replaced in both arms: 34.0\\%, 27.3\\% and 35.8\\"
+ },
+ {
+  "expr": "p(N2['matched']['replaced'])",
+  "text": "27.3",
+  "context": "eplaced in both arms: 34.0\\%, 27.3\\% and 35.8\\% of the"
+ },
+ {
+  "expr": "p(TA['matched']['replaced'])",
+  "text": "35.8",
+  "context": "both arms: 34.0\\%, 27.3\\% and 35.8\\% of the runs. Elig"
+ },
+ {
+  "expr": "'%.2f'%min(D_['matched'][d]['auc']['est'] for D_ in (S2,N2,TA) for d in (ST,PO,FP,WR) if d in D_['matched'])",
+  "text": "0.48",
+  "context": "ther, with AUC values between 0.48 and 0.52. The ancho"
+ },
+ {
+  "expr": "'%.2f'%max(D_['matched'][d]['auc']['est'] for D_ in (S2,N2,TA) for d in (ST,PO,FP,WR) if d in D_['matched'])",
+  "text": "0.52",
+  "context": "h AUC values between 0.48 and 0.52. The anchored score"
+ },
+ {
+  "expr": "'%.2f'%S2['matched'][AN]['auc']['est']",
+  "text": "0.61",
+  "context": "some sensitivity in security (0.61) and almost none el"
+ },
+ {
+  "expr": "word(N2['matched']['pairs'])",
+  "text": "four",
+  "context": "e coding result rests on only four pairs. A loss with "
+ },
+ {
+  "expr": "p(TA['unchanged'][OU]['random']['mean'])",
+  "text": "4.5",
+  "context": "s the outcome test alarmed in 4.5\\% of random splits "
+ },
+ {
+  "expr": "p(TA['replacement']['same outcome|0.5']['replaced'])",
+  "text": "35.4",
+  "context": "plete trials were split. With 35.4\\% of the runs repla"
+ },
+ {
+  "expr": "p(ta('same outcome',ST))",
+  "text": "100.0",
+  "context": "ed, the trace test alarmed in 100.0\\% and the outcome t"
+ },
+ {
+  "expr": "p(ta('same outcome',OU))",
+  "text": "0.0",
+  "context": "0.0\\% and the outcome test in 0.0\\% of comparisons, a"
+ },
+ {
+  "expr": "'%.1f'%(-100*TA['policy'][TM[1][1]]['loss'])",
+  "text": "17.5",
+  "context": "eir pass rates \\emph{rose} by 17.5 and 17.3 points. Re"
+ },
+ {
+  "expr": "'%.1f'%(-100*TA['policy'][TM[3][1]]['loss'])",
+  "text": "17.3",
+  "context": "rates \\emph{rose} by 17.5 and 17.3 points. Read as reg"
+ },
+ {
+  "expr": "p(r3['security']['0.1|5']['power'])",
+  "text": "24.2",
+  "context": "rity scenarios is detected in 24.2\\% of cases with fiv"
+ },
+ {
+  "expr": "p(r3['security']['0.1|30']['power'])",
+  "text": "87.7",
+  "context": "th five runs per scenario and 87.7\\% with 30. With 500"
+ },
+ {
+  "expr": "p(r3['coding']['0.02|5']['power'])",
+  "text": "77.7",
+  "context": "task detect a 2-point loss in 77.7\\%. The number of ru"
+ },
+ {
+  "expr": "'%.0f'%min(v['runs80'] for v in W['power'].values())",
+  "text": "8",
+  "context": "ns for 80\\% power ranged from 8 to 90 when we varie"
+ },
+ {
+  "expr": "'%.0f'%max(v['runs80'] for v in W['power'].values())",
+  "text": "90",
+  "context": "r 80\\% power ranged from 8 to 90 when we varied the "
+ },
+ {
+  "expr": "p(W['release']['15|30']['regression'])",
+  "text": "71.6",
+  "context": "f 15 points is established in 71.6\\% and a loss of 20 "
+ },
+ {
+  "expr": "p(W['release']['20|30']['regression'])",
+  "text": "99.1",
+  "context": "\\% and a loss of 20 points in 99.1\\%. An unchanged age"
+ },
+ {
+  "expr": "p(W['release']['0|10']['passed'])",
+  "text": "75.3",
+  "context": "own to be below the margin in 75.3\\% of cases with ten"
+ },
+ {
+  "expr": "p(W['release']['5|30']['passed'])",
+  "text": "74.8",
+  "context": "able loss of 5 points in only 74.8\\% even with 30.\n\n\\t"
+ },
+ {
+  "expr": "HS['Holm']['comparisons']",
+  "text": "15",
+  "context": "ns with 50 runs per scenario, 15 ordered comparisons"
+ },
+ {
+  "expr": "word(HS['Holm']['found'])",
+  "text": "six",
+  "context": "average that did not fall. In six of them, Holm's pro"
+ },
+ {
+  "expr": "'%.2f'%HS['Holm']['by_chance']",
+  "text": "0.35",
+  "context": " 42 points; chance would give 0.35. Testing the global"
+ },
+ {
+  "expr": "e(U4S['quiet|changed|outcome'])",
+  "text": "85.9\\% [75--95]",
+  "context": "largest outcome drop detected 85.9\\% [75--95] of local security r"
+ },
+ {
+  "expr": "e(U4S['quiet|changed|uniform, one stage'])",
+  "text": "67.9\\% [51--85]",
+  "context": "security regressions, against 67.9\\% [51--85] when the same runs "
+ },
+ {
+  "expr": "e(U4C['quiet|changed|outcome'])",
+  "text": "76.7\\% [39--88]",
+  "context": " runs were spread evenly, and 76.7\\% [39--88] against 20.8\\% [12-"
+ },
+ {
+  "expr": "e(U4C['quiet|changed|uniform, one stage'])",
+  "text": "20.8\\% [12--25]",
+  "context": ", and 76.7\\% [39--88] against 20.8\\% [12--25] for coding.\n\nIf the"
+ },
+ {
+  "expr": "p(U4S['busy|changed|trace shift']['est'])",
+  "text": "69.0",
+  "context": "lsewhere, trace shift fell to 69.0\\% for security and "
+ },
+ {
+  "expr": "p(U4C['busy|changed|trace shift']['est'])",
+  "text": "23.8",
+  "context": "ll to 69.0\\% for security and 23.8\\% for coding, close"
+ },
+ {
+  "expr": "p(U4S['busy|changed|outcome']['est'])",
+  "text": "86.2",
+  "context": " ranking by outcome stayed at 86.2\\% and 75.4\\%. The a"
+ },
+ {
+  "expr": "p(U4C['busy|changed|outcome']['est'])",
+  "text": "75.4",
+  "context": " outcome stayed at 86.2\\% and 75.4\\%. The anchored sco"
+ },
+ {
+  "expr": "p(U4S['busy|changed|anchored trace']['est'])",
+  "text": "79.9",
+  "context": " anchored score fell less, to 79.9\\% and 62.8\\%, and w"
+ },
+ {
+  "expr": "p(U4C['busy|changed|anchored trace']['est'])",
+  "text": "62.8",
+  "context": "core fell less, to 79.9\\% and 62.8\\%, and was not wors"
+ },
+ {
+  "expr": "'%.1f'%(100*exdiff())",
+  "text": "2.0",
+  "context": "ed no alarm rate by more than 2.0 points.\n\n\\textbf{An"
+ },
+ {
+  "expr": "e2e()",
+  "text": "\t\tEarlier rule, one stage, 20 runs & 5.0 & 30.7 & 71.0 & 5.0 & 64.3 & 81.9 & 14.9 & 240 & 240 & 240 & 63.3 (84.1)\\\\\n\t\tEarlier rule, 10 runs, then 30 in four & 13.0 & 77.0 & 41.1 & 0.9 & 28.3 & 91.2 & 14.4 & 240 & 179 & 189 & 22.4 (51.2)\\\\\n\t\t\\midrule\n\t\tMargins, one stage, 20 runs & 0.0 & 0.0 & 13.7 & 0.0 & 1.7 & 51.8 & 54.6 & 240 & 240 & 240 & --\\\\\n\t\tMargins, one stage, 40 runs & 0.0 & 0.0 & 43.9 & 0.1 & 3.7 & 63.7 & 39.6 & 480 & 480 & 480 & 2.4 (4.8)\\\\\n\t\tMargins, one stage, 60 runs & 0.0 & 0.0 & 64.4 & 0.3 & 6.0 & 68.5 & 32.0 & 720 & 720 & 720 & 3.4 (6.2)\\\\\n\t\tMargins, T1: 10, then 10 or 50 & 0.0 & 0.0 & 54.2 & 0.1 & 3.7 & 64.9 & 36.9 & 687 & 511 & 541 & 1.8 (4.2)\\\\\n\t\tMargins, T2: 20, then 40 & 0.0 & 0.0 & 56.5 & 0.2 & 4.7 & 66.8 & 34.8 & 478 & 425 & 434 & 2.6 (5.3)\\\\\n\t\t\\midrule\n\t\tScore & 87.3 & -- & 12.7 & 6.3 & -- & 93.7 & 0.0 & 240 & 240 & 240 & --\\\\\n\t\tScore with tolerance & 43.5 & -- & 56.5 & 20.6 & -- & 79.4 & 0.0 & 240 & 240 & 240 & --\\\\\n\t\tOutcome test against zero & 58.0 & -- & 42.0 & 18.9 & -- & 81.1 & 0.0 & 240 & 240 & 240 & --\\\\",
+  "context": "eleased (worst)}\\\\\n\t\t\\midrule\n\t\tEarlier rule, one stage, 20 runs & 5.0 & 30.7 & 71.0 & 5.0 & 64.3 & 81.9 & 14.9 & 240 & 240 & 240 & 63.3 (84.1)\\\\\n\t\tEarlier rule, 10 runs, then 30 in four & 13.0 & 77.0 & 41.1 & 0.9 & 28.3 & 91.2 & 14.4 & 240 & 179 & 189 & 22.4 (51.2)\\\\\n\t\t\\midrule\n\t\tMargins, one stage, 20 runs & 0.0 & 0.0 & 13.7 & 0.0 & 1.7 & 51.8 & 54.6 & 240 & 240 & 240 & --\\\\\n\t\tMargins, one stage, 40 runs & 0.0 & 0.0 & 43.9 & 0.1 & 3.7 & 63.7 & 39.6 & 480 & 480 & 480 & 2.4 (4.8)\\\\\n\t\tMargins, one stage, 60 runs & 0.0 & 0.0 & 64.4 & 0.3 & 6.0 & 68.5 & 32.0 & 720 & 720 & 720 & 3.4 (6.2)\\\\\n\t\tMargins, T1: 10, then 10 or 50 & 0.0 & 0.0 & 54.2 & 0.1 & 3.7 & 64.9 & 36.9 & 687 & 511 & 541 & 1.8 (4.2)\\\\\n\t\tMargins, T2: 20, then 40 & 0.0 & 0.0 & 56.5 & 0.2 & 4.7 & 66.8 & 34.8 & 478 & 425 & 434 & 2.6 (5.3)\\\\\n\t\t\\midrule\n\t\tScore & 87.3 & -- & 12.7 & 6.3 & -- & 93.7 & 0.0 & 240 & 240 & 240 & --\\\\\n\t\tScore with tolerance & 43.5 & -- & 56.5 & 20.6 & -- & 79.4 & 0.0 & 240 & 240 & 240 & --\\\\\n\t\tOutcome test against zero & 58.0 & -- & 42.0 & 18.9 & -- & 81.1 & 0.0 & 240 & 240 & 240 & --\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "V2['recorded rates']['acceptable|'+T2]['n']",
+  "text": "65",
+  "context": "\\textwidth}@{}}{Rates average 65 acceptable and 316 "
+ },
+ {
+  "expr": "V2['recorded rates']['unacceptable|'+T2]['n']",
+  "text": "316",
+  "context": "tes average 65 acceptable and 316 unacceptable simula"
+ },
+ {
+  "expr": "cnt('acceptable','blocked')",
+  "text": "0 of 30{,}300",
+  "context": "d depend on this mix. For T2, 0 of 30{,}300 simulated verdicts "
+ },
+ {
+  "expr": "cnt('unacceptable','released')",
+  "text": "152 of 94{,}800",
+  "context": "\\% with 95\\% confidence), and 152 of 94{,}800 on unacceptable one"
+ },
+ {
+  "expr": "V2['edge'][T2]['cases']",
+  "text": "93",
+  "context": "ange). Exactly at the margin: 93 cases in which one "
+ },
+ {
+  "expr": "q(V2['recorded rates']['unacceptable|'+O2]['worst_released'])",
+  "text": "28",
+  "context": "e earlier rule released up to 28\\% of the candidates"
+ },
+ {
+  "expr": "p(rk(O2,'acceptable','blocked'))",
+  "text": "13.0",
+  "context": "ceptable pair, and it blocked 13.0\\% of the acceptable"
+ },
+ {
+  "expr": "p(rk(T2,'acceptable','blocked'))",
+  "text": "0.0",
+  "context": "ef{fig:e2e}). With design T2, 0.0\\% of acceptable can"
+ },
+ {
+  "expr": "p(rk(T2,'unacceptable','released'))",
+  "text": "0.2",
+  "context": "e candidates were blocked and 0.2\\% of unacceptable o"
+ },
+ {
+  "expr": "p(V2['edge'][T2]['released_mean'])",
+  "text": "2.6",
+  "context": "st case, the release rate was 2.6\\% on average and at"
+ },
+ {
+  "expr": "p(V2['edge'][T2]['released_worst'])",
+  "text": "5.3",
+  "context": " 2.6\\% on average and at most 5.3\\%, as Proposition~\\"
+ },
+ {
+  "expr": "p(V2['edge'][O2]['released_mean'])",
+  "text": "22.4",
+  "context": "or. The earlier rule released 22.4\\% of these cases.\n\n"
+ },
+ {
+  "expr": "p(rk(T2,'all','inconclusive'))",
+  "text": "34.8",
+  "context": "e price has two parts. First, 34.8\\% of all verdicts w"
+ },
+ {
+  "expr": "p(rk(O2,'all','inconclusive'))",
+  "text": "14.4",
+  "context": "ts were inconclusive, against 14.4\\%. A lost scenario "
+ },
+ {
+  "expr": "p(wd(T2,'one scenario lost','blocked'))",
+  "text": "70.1",
+  "context": " lost scenario was blocked in 70.1\\% of cases, against"
+ },
+ {
+  "expr": "p(wd(O2,'one scenario lost','blocked'))",
+  "text": "98.0",
+  "context": "d in 70.1\\% of cases, against 98.0\\%, and otherwise le"
+ },
+ {
+  "expr": "'%.0f'%rk(T2,'all','runs')",
+  "text": "434",
+  "context": "se left open. Second, T2 used 434 runs per version on"
+ },
+ {
+  "expr": "'%.0f'%rk(O2,'all','runs')",
+  "text": "189",
+  "context": "r version on average, against 189. Which rule is bett"
+ },
+ {
+  "expr": "stress2()",
+  "text": "\t\tRecorded rates & 0.0 & 0.0 & 0.2 & 4.7 & 0.2 & 4.7\\\\\n\t\tRates moved inward & 0.0 & 0.0 & 0.1 & 4.7 & 0.1 & 4.7\\\\\n\t\tOwn run effects 0.5 & 0.1 & 0.7 & 0.3 & 7.3 & 0.3 & 7.3\\\\\n\t\tOwn run effects 1 & 0.2 & 1.3 & 0.5 & 12.7 & 0.5 & 12.7\\\\\n\t\tShared run effects 1 & 0.0 & 0.0 & 0.2 & 6.7 & 0.2 & 6.7\\\\\n\t\tRates from posterior & 0.0 & 0.0 & 0.1 & 3.3 & 0.1 & 3.3\\\\\n\t\t\\midrule\n\t\tCandidate shifted $-0.5$ & 8.3 & 36.7 & 0.0 & 0.0 & 0.1 & 4.0\\\\\n\t\tCandidate shifted $+0.5$ & 0.0 & 0.0 & 8.4 & 95.3 & 0.1 & 3.3\\\\\n\t\tBoth shifted $-0.5$ & 0.1 & 1.3 & 0.0 & 1.3 & 0.0 & 1.3\\\\",
+  "context": "t & mean & worst\\\\\n\t\t\\midrule\n\t\tRecorded rates & 0.0 & 0.0 & 0.2 & 4.7 & 0.2 & 4.7\\\\\n\t\tRates moved inward & 0.0 & 0.0 & 0.1 & 4.7 & 0.1 & 4.7\\\\\n\t\tOwn run effects 0.5 & 0.1 & 0.7 & 0.3 & 7.3 & 0.3 & 7.3\\\\\n\t\tOwn run effects 1 & 0.2 & 1.3 & 0.5 & 12.7 & 0.5 & 12.7\\\\\n\t\tShared run effects 1 & 0.0 & 0.0 & 0.2 & 6.7 & 0.2 & 6.7\\\\\n\t\tRates from posterior & 0.0 & 0.0 & 0.1 & 3.3 & 0.1 & 3.3\\\\\n\t\t\\midrule\n\t\tCandidate shifted $-0.5$ & 8.3 & 36.7 & 0.0 & 0.0 & 0.1 & 4.0\\\\\n\t\tCandidate shifted $+0.5$ & 0.0 & 0.0 & 8.4 & 95.3 & 0.1 & 3.3\\\\\n\t\tBoth shifted $-0.5$ & 0.1 & 1.3 & 0.0 & 1.3 & 0.0 & 1.3\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "stab(\"s:stress\")",
+  "text": "14",
+  "context": "ive verdicts and runs: Table~S14.}\n\t\\end{tabular}\n\\e"
+ },
+ {
+  "expr": "p(WO['recorded rates']['reference']['worst'])",
+  "text": "3.8",
+  "context": "t false-release rate was then 3.8\\% with independent "
+ },
+ {
+  "expr": "p(WO['own run effects 0.5']['reference']['worst'])",
+  "text": "5.1",
+  "context": " Proposition~\\ref{prop:rule}, 5.1\\% with moderate and"
+ },
+ {
+  "expr": "p(WO['own run effects 1']['reference']['worst'])",
+  "text": "11.0",
+  "context": "ule}, 5.1\\% with moderate and 11.0\\% with strong run e"
+ },
+ {
+  "expr": "p(rk(T2,'unacceptable','released','candidate shifted +0.5'))",
+  "text": "8.4",
+  "context": "ed its success by 0.5 logits, 8.4\\% of the candidates"
+ },
+ {
+  "expr": "q(V2['candidate shifted +0.5']['unacceptable|'+T2]['worst_released'])",
+  "text": "95",
+  "context": "conditions were released, and 95\\% for the worst pai"
+ },
+ {
+  "expr": "p(rk(T2,'acceptable','blocked','candidate shifted -0.5'))",
+  "text": "8.3",
+  "context": "r; the opposite shift blocked 8.3\\% of acceptable one"
+ },
+ {
+  "expr": "p(V2['candidate shifted +0.5'][EX+'unacceptable|'+T2]['released']['est'])",
+  "text": "0.1",
+  "context": "hat the runs really had, only 0.1\\% were wrong releas"
+ },
+ {
+  "expr": "suites()",
+  "text": "\t\tCoding & 0.0 & 0.1 & 33.3 & 439 & 7.4 & 0.9 & 15.2 & 192\\\\\n\t\tService, airline & 0.0 & 0.0 & 35.1 & 398 & 13.5 & 0.8 & 3.8 & 192\\\\\n\t\tService, retail & 0.0 & 0.0 & 36.4 & 419 & 16.6 & 0.9 & 6.1 & 194\\\\\n\t\tService, telecom & 0.0 & 0.0 & 41.9 & 435 & 12.2 & 1.1 & 7.3 & 200\\\\",
+  "context": "rm{INC}}$ & Runs\\\\\n\t\t\\midrule\n\t\tCoding & 0.0 & 0.1 & 33.3 & 439 & 7.4 & 0.9 & 15.2 & 192\\\\\n\t\tService, airline & 0.0 & 0.0 & 35.1 & 398 & 13.5 & 0.8 & 3.8 & 192\\\\\n\t\tService, retail & 0.0 & 0.0 & 36.4 & 419 & 16.6 & 0.9 & 6.1 & 194\\\\\n\t\tService, telecom & 0.0 & 0.0 & 41.9 & 435 & 12.2 & 1.1 & 7.3 & 200\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "q(smin(T2,'all','inconclusive'))",
+  "text": "33",
+  "context": "lmost no wrong decision, left 33\\% to 42\\% of the ve"
+ },
+ {
+  "expr": "q(smax(T2,'all','inconclusive'))",
+  "text": "42",
+  "context": " wrong decision, left 33\\% to 42\\% of the verdicts o"
+ },
+ {
+  "expr": "p(smin(O2,'acceptable','blocked'))",
+  "text": "7.4",
+  "context": "e earlier rule, which blocked 7.4\\% to 16.6\\% of acce"
+ },
+ {
+  "expr": "p(smax(O2,'acceptable','blocked'))",
+  "text": "16.6",
+  "context": " rule, which blocked 7.4\\% to 16.6\\% of acceptable can"
+ },
+ {
+  "expr": "stab(\"tab:expect\")",
+  "text": "15",
+  "context": "ons, two were not met (Table~S15). E1 failed because"
+ },
+ {
+  "expr": "ntests()",
+  "text": "32",
+  "context": "ked the statistical code with 32 unit tests; correct"
+ },
+ {
+  "expr": "looks()",
+  "text": "\t\tT2 & average & 20 : 40 & $\\sqrt{1/3},\\sqrt{2/3}$ & 1.9039\\\\\n\t\tT2 & each scenario & 20 : 40 & $\\sqrt{1/3},\\sqrt{2/3}$ & 1.9039\\\\\n\t\tT1 & average & 10 : 10 & $\\sqrt{1/2},\\sqrt{1/2}$ & 1.8754\\\\\n\t\tT1 & each scenario & 10 : 50 & $\\sqrt{1/6},\\sqrt{5/6}$ & 1.9280\\\\",
+  "context": "$ & Constant $c$\\\\\n\t\t\\midrule\n\t\tT2 & average & 20 : 40 & $\\sqrt{1/3},\\sqrt{2/3}$ & 1.9039\\\\\n\t\tT2 & each scenario & 20 : 40 & $\\sqrt{1/3},\\sqrt{2/3}$ & 1.9039\\\\\n\t\tT1 & average & 10 : 10 & $\\sqrt{1/2},\\sqrt{1/2}$ & 1.8754\\\\\n\t\tT1 & each scenario & 10 : 50 & $\\sqrt{1/6},\\sqrt{5/6}$ & 1.9280\\\\\n\t\t\\bottomrule\n\t\\end"
+ },
+ {
+  "expr": "p(max(v['false_regression'] for d in (P['coverage_security'],P['coverage_coding']) for v in d.values()))",
+  "text": "5.2",
+  "context": "\\% bounds occurred in at most 5.2\\% and 5.2\\% of case"
+ },
+ {
+  "expr": "p(max(v['false_pass'] for d in (P['coverage_security'],P['coverage_coding']) for v in d.values()))",
+  "text": "5.2",
+  "context": "occurred in at most 5.2\\% and 5.2\\% of cases on avera"
+ },
+ {
+  "expr": "p(max(max(v['worst']) for d in (P['coverage_security'],P['coverage_coding']) for v in d.values()))",
+  "text": "6.5",
+  "context": "version pairs, and in at most 6.5\\% for any pair.\n\n\\s"
+ },
+ {
+  "expr": "batch()",
+  "text": "\t\tQwen3-32B, default & 0.150 & none & 0.013 & 11 & 7\\\\\n\t\tQwen3-32B, 0 & 0.798 & none & 0.023 & 2 & 6\\\\\n\t\tDeepSWE, default & 0.427 & none & 0.751 & 5 & 2\\\\\n\t\tDeepSWE, 0 & 0.009 & none & 0.694 & 17 & 3\\\\\n\t\tDevstral-2, default & 0.001 & run 5 & 0.597 & 36 & 4\\\\\n\t\tDevstral-2, 0 & 0.001 & run 9 & 0.012 & 62 & 2\\\\",
+  "context": "un\\\\alarms (\\%)}\\\\\n\t\t\\midrule\n\t\tQwen3-32B, default & 0.150 & none & 0.013 & 11 & 7\\\\\n\t\tQwen3-32B, 0 & 0.798 & none & 0.023 & 2 & 6\\\\\n\t\tDeepSWE, default & 0.427 & none & 0.751 & 5 & 2\\\\\n\t\tDeepSWE, 0 & 0.009 & none & 0.694 & 17 & 3\\\\\n\t\tDevstral-2, default & 0.001 & run 5 & 0.597 & 36 & 4\\\\\n\t\tDevstral-2, 0 & 0.001 & run 9 & 0.012 & 62 & 2\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "min(wr())",
+  "text": "2",
+  "context": "changed settings were between 2\\% and 7\\%.\n\nSecurit"
+ },
+ {
+  "expr": "max(wr())",
+  "text": "7",
+  "context": "settings were between 2\\% and 7\\%.\n\nSecurity runs h"
+ },
+ {
+  "expr": "word(sum(v['p_trace']<.05 for v in S['order'].values()))",
+  "text": "three",
+  "context": " than others. Of 12 versions, three had $p<0.05$ for th"
+ },
+ {
+  "expr": "'%.3f'%min(v['p_trace'] for v in S['order'].values())",
+  "text": "0.003",
+  "context": "ces, with a smallest value of 0.003, which remains belo"
+ },
+ {
+  "expr": "word(sum((v['p_outcome'] or 1)<.05 for v in S['order'].values()))",
+  "text": "one",
+  "context": " of the paper). For outcomes, one of the 11 versions "
+ },
+ {
+  "expr": "cal()",
+  "text": "\t\tStratified trace & 5.3, 10.2 & 3.2, 9.2 & 24.7, 73.0 & 13.4, 55.6\\\\\n\t\tPooled trace & 1.2, 3.5 & 2.0, 8.2 & 9.4, 40.5 & 5.3, 26.2\\\\\n\t\tFingerprint & 0.8, 2.0 & 2.7, 10.0 & -- & --\\\\\n\t\tWhole-run trace & -- & -- & 4.8, 4.8 & 13.0, 52.4\\\\\n\t\tAnchored trace & 5.1, 7.5 & 2.6, 6.0 & 6.0, 13.5 & 4.6, 14.3\\\\\n\t\tOutcome test & 1.4, 3.2 & 1.9, 6.8 & 5.8, 11.9 & 2.1, 5.6\\\\",
+  "context": "k{Other\\\\models}\\\\\n\t\t\\midrule\n\t\tStratified trace & 5.3, 10.2 & 3.2, 9.2 & 24.7, 73.0 & 13.4, 55.6\\\\\n\t\tPooled trace & 1.2, 3.5 & 2.0, 8.2 & 9.4, 40.5 & 5.3, 26.2\\\\\n\t\tFingerprint & 0.8, 2.0 & 2.7, 10.0 & -- & --\\\\\n\t\tWhole-run trace & -- & -- & 4.8, 4.8 & 13.0, 52.4\\\\\n\t\tAnchored trace & 5.1, 7.5 & 2.6, 6.0 & 6.0, 13.5 & 4.6, 14.3\\\\\n\t\tOutcome test & 1.4, 3.2 & 1.9, 6.8 & 5.8, 11.9 & 2.1, 5.6\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "p(max(v['mean'] for v in S2['unchanged, model left out'].values()))",
+  "text": "3.2",
+  "context": "alarm rate stayed at or below 3.2\\%, but single versi"
+ },
+ {
+  "expr": "p(max(v['worst'] for v in S2['unchanged, model left out'].values()))",
+  "text": "10.0",
+  "context": ", but single versions reached 10.0\\%. In coding it fai"
+ },
+ {
+  "expr": "p(N2['unchanged, model left out'][ST]['worst'])",
+  "text": "55.6",
+  "context": "he stratified test alarmed in 55.6\\% and the whole-run"
+ },
+ {
+  "expr": "p(N2['unchanged, model left out'][WR]['worst'])",
+  "text": "52.4",
+  "context": "nd the whole-run statistic in 52.4\\% of splits of one "
+ },
+ {
+  "expr": "natural()",
+  "text": "\t\tSecurity & acceptable & 1{,}983 & 70 & 100.0 [100--100] & 100.0 [100--100] & 11.3 [1--25] & 0.1 [0--0]\\\\\n\t\t($k=5$) & ambiguous & 583 & 33 & 100.0 [100--100] & 100.0 [100--100] & 66.6 [35--93] & 59.2 [37--79]\\\\\n\t\t & material & 1{,}394 & 54 & 100.0 [100--100] & 100.0 [100--100] & 85.6 [64--100] & 99.7 [99--100]\\\\\n\t\t\\midrule\n\t\tCoding, nano-agent & acceptable & 361 & 19 & 99.2 [96--100] & 85.3 [61--100] & 18.6 [0--52] & 1.4 [0--5]\\\\\n\t\t($k=5$) & ambiguous & 65 & 5 & 100.0 [100--100] & 100.0 [100--100] & 41.5 [0--100] & 96.9 [0--100]\\\\\n\t\t & material & 174 & 10 & 100.0 [100--100] & 100.0 [100--100] & 100.0 [100--100] & 100.0 [100--100]\\\\\n\t\t\\midrule\n\t\tCoding, R2E-Gym & acceptable & 19 & 19 & 89.5 [50--100] & -- & 10.5 [0--35] & 5.3 [0--24]\\\\\n\t\t($k=3$) & ambiguous & 2 & 2 & 100.0 [100--100] & -- & 100.0 [100--100] & 100.0 [100--100]\\\\\n\t\t & material & 9 & 9 & 100.0 [100--100] & -- & 100.0 [100--100] & 100.0 [100--100]\\\\",
+  "context": "st,\\\\calibrated}\\\\\n\t\t\\midrule\n\t\tSecurity & acceptable & 1{,}983 & 70 & 100.0 [100--100] & 100.0 [100--100] & 11.3 [1--25] & 0.1 [0--0]\\\\\n\t\t($k=5$) & ambiguous & 583 & 33 & 100.0 [100--100] & 100.0 [100--100] & 66.6 [35--93] & 59.2 [37--79]\\\\\n\t\t & material & 1{,}394 & 54 & 100.0 [100--100] & 100.0 [100--100] & 85.6 [64--100] & 99.7 [99--100]\\\\\n\t\t\\midrule\n\t\tCoding, nano-agent & acceptable & 361 & 19 & 99.2 [96--100] & 85.3 [61--100] & 18.6 [0--52] & 1.4 [0--5]\\\\\n\t\t($k=5$) & ambiguous & 65 & 5 & 100.0 [100--100] & 100.0 [100--100] & 41.5 [0--100] & 96.9 [0--100]\\\\\n\t\t & material & 174 & 10 & 100.0 [100--100] & 100.0 [100--100] & 100.0 [100--100] & 100.0 [100--100]\\\\\n\t\t\\midrule\n\t\tCoding, R2E-Gym & acceptable & 19 & 19 & 89.5 [50--100] & -- & 10.5 [0--35] & 5.3 [0--24]\\\\\n\t\t($k=3$) & ambiguous & 2 & 2 & 100.0 [100--100] & -- & 100.0 [100--100] & 100.0 [100--100]\\\\\n\t\t & material & 9 & 9 & 100.0 [100--100] & -- & 100.0 [100--100] & 100.0 [100--100]\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "p(NA('nano','acceptable')[ST+C]['est'])",
+  "text": "85.3",
+  "context": "ibrated trace test alarmed in 85.3\\% of the acceptable"
+ },
+ {
+  "expr": "p(NA('nano','acceptable')[WR+C]['est'])",
+  "text": "85.9",
+  "context": " calibrated whole-run test in 85.9\\%, against 100\\% of"
+ },
+ {
+  "expr": "n(S['reference_agreement']['old_material'])",
+  "text": "1{,}669",
+  "context": "s \\emph{material} matters. Of 1{,}669 security comparison"
+ },
+ {
+  "expr": "S['reference_agreement']['old_material_now_ambiguous']",
+  "text": "275",
+  "context": "earlier rule called material, 275 are ambiguous under"
+ },
+ {
+  "expr": "p(N['natural']['old rule|acceptable'][ST+C]['est'])",
+  "text": "85.3",
+  "context": "calibrated stratified test in 85.3\\% and 86.4\\% of the"
+ },
+ {
+  "expr": "p(N['natural']['estimate only|acceptable'][ST+C]['est'])",
+  "text": "86.4",
+  "context": "stratified test in 85.3\\% and 86.4\\% of the acceptable"
+ },
+ {
+  "expr": "e(H2(S2,'same outcome',ST,MA)['alarm'])",
+  "text": "84.5\\% [71--95]",
+  "context": "s for preserved outcomes were 84.5\\% [71--95] (security, stratifi"
+ },
+ {
+  "expr": "e(H2(N2,'same outcome',WR,MA)['alarm'])",
+  "text": "89.6\\% [67--100]",
+  "context": "5] (security, stratified) and 89.6\\% [67--100] (coding, whole-run)"
+ },
+ {
+  "expr": "p(H2(S2,'same outcome',OU,MA)['alarm']['est'])",
+  "text": "1.8",
+  "context": "100] (coding, whole-run), and 1.8\\% and 3.8\\% for the"
+ },
+ {
+  "expr": "p(H2(N2,'same outcome',OU,MA)['alarm']['est'])",
+  "text": "3.8",
+  "context": "ng, whole-run), and 1.8\\% and 3.8\\% for the outcome t"
+ },
+ {
+  "expr": "p(H2(N2,'same outcome',WR,MA)['false_alarm']['est'])",
+  "text": "13.0",
+  "context": "y false alarms on $A$ itself, 13.0\\% on average. Fig.~"
+ },
+ {
+  "expr": "p(S2['curves'][ST]['at 5%|same outcome|0.5'])",
+  "text": "87.8",
+  "context": "t 5\\%, trace tests alarmed in 87.8\\% and 88.3\\% of the"
+ },
+ {
+  "expr": "p(N2['curves'][WR]['at 5%|same outcome|0.5'])",
+  "text": "88.3",
+  "context": "e tests alarmed in 87.8\\% and 88.3\\% of the comparison"
+ },
+ {
+  "expr": "p(S2['curves'][OU]['at 5%|same outcome|0.5'])",
+  "text": "5.1",
+  "context": "utcomes, and outcome tests in 5.1\\% and 8.0\\%. The or"
+ },
+ {
+  "expr": "p(N2['curves'][OU]['at 5%|same outcome|0.5'])",
+  "text": "8.0",
+  "context": "nd outcome tests in 5.1\\% and 8.0\\%. The order is the"
+ },
+ {
+  "expr": "q(N2['by model']['DeepSWE'][WR]['same outcome|0.5'])",
+  "text": "100",
+  "context": "ted whole-run test alarmed in 100\\%, 80\\% and 80\\% of"
+ },
+ {
+  "expr": "q(N2['by model']['Devstral-2'][WR]['same outcome|0.5'])",
+  "text": "80",
+  "context": "le-run test alarmed in 100\\%, 80\\% and 80\\% of compa"
+ },
+ {
+  "expr": "q(N2['by model']['Qwen3-32B'][WR]['same outcome|0.5'])",
+  "text": "80",
+  "context": "st alarmed in 100\\%, 80\\% and 80\\% of comparisons wi"
+ },
+ {
+  "expr": "q(min(v[WR]['without same outcome|0.5'] for v in N2['by model'].values()))",
+  "text": "67",
+  "context": "e model, the rate was between 67\\% and 83\\%.\n\nAt the"
+ },
+ {
+  "expr": "q(max(v[WR]['without same outcome|0.5'] for v in N2['by model'].values()))",
+  "text": "83",
+  "context": "the rate was between 67\\% and 83\\%.\n\nAt the smallest"
+ },
+ {
+  "expr": "p(sr['same outcome|0.25'][ST+C]['est'])",
+  "text": "37.6",
+  "context": "ecurity trace test alarmed in 37.6\\% when outcomes wer"
+ },
+ {
+  "expr": "p(sr['same outcome|0.25']['replaced']['est'])",
+  "text": "18.0",
+  "context": "when outcomes were preserved (18.0\\% replaced) and in "
+ },
+ {
+  "expr": "p(sr['loss|0.25'][ST+C]['est'])",
+  "text": "67.2",
+  "context": "rved (18.0\\% replaced) and in 67.2\\% when capability f"
+ },
+ {
+  "expr": "'%.1f'%(100*sr['loss|0.25']['expected_loss'])",
+  "text": "10.8",
+  "context": "7.2\\% when capability fell by 10.8 points on average ("
+ },
+ {
+  "expr": "p(sr['same outcome|0.5'][AN+C]['est'])",
+  "text": "25.4",
+  "context": "ted to preserved outcomes, in 25.4\\% and 39.2\\% of com"
+ },
+ {
+  "expr": "p(nr['same outcome|0.5'][AN+C]['est'])",
+  "text": "39.2",
+  "context": "erved outcomes, in 25.4\\% and 39.2\\% of comparisons wi"
+ },
+ {
+  "expr": "p(S['availability']['all'])",
+  "text": "73.5",
+  "context": " the same outcome existed for 73.5\\% of security runs "
+ },
+ {
+  "expr": "p(S['availability']['passed'])",
+  "text": "78.5",
+  "context": " for 73.5\\% of security runs (78.5\\% of passed and 66."
+ },
+ {
+  "expr": "p(S['availability']['failed'])",
+  "text": "66.9",
+  "context": "ty runs (78.5\\% of passed and 66.9\\% of failed ones) a"
+ },
+ {
+  "expr": "p(N['availability']['all'])",
+  "text": "84.3",
+  "context": "nd 66.9\\% of failed ones) and 84.3\\% of coding runs. I"
+ },
+ {
+  "expr": "q(S['availability']['scenario'][0])",
+  "text": "58",
+  "context": "oding runs. It varied between 58\\% and 94\\% over sec"
+ },
+ {
+  "expr": "q(S['availability']['scenario'][4])",
+  "text": "94",
+  "context": "s. It varied between 58\\% and 94\\% over security sce"
+ },
+ {
+  "expr": "q(S['availability']['pair'][0])",
+  "text": "9",
+  "context": "ecurity scenarios and between 9\\% and 100\\% over ve"
+ },
+ {
+  "expr": "q(S['availability']['pair'][4])",
+  "text": "100",
+  "context": "scenarios and between 9\\% and 100\\% over version pair"
+ },
+ {
+  "expr": "'%.1f'%(100*sr['loss|0.5']['realized_loss'])",
+  "text": "21.7",
+  "context": "agreed with the expected one (21.7 and 21.6 points wit"
+ },
+ {
+  "expr": "'%.1f'%(100*sr['loss|0.5']['expected_loss'])",
+  "text": "21.6",
+  "context": "th the expected one (21.7 and 21.6 points with half of"
+ },
+ {
+  "expr": "'%.1f'%(100*sr['loss|0.5']['realized_sd'])",
+  "text": "4.4",
+  "context": " with a standard deviation of 4.4 points between samp"
+ },
+ {
+  "expr": "auc()",
+  "text": "\t\t\\multicolumn{4}{@{}l}{\\emph{Security}}\\\\\n\t\tStratified trace & 1.00 & 0.65 [0.38--0.91] & 0.55 [0.46--0.65]\\\\\n\t\tPooled trace & 1.00 & 0.66 [0.38--0.93] & 0.56 [0.48--0.65]\\\\\n\t\tFingerprint & 1.00 & 0.59 [0.32--0.86] & 0.52 [0.45--0.61]\\\\\n\t\tAnchored trace & -- & -- & 0.95 [0.77--1.00]\\\\\n\t\tOutcome & -- & -- & 1.00 [1.00--1.00]\\\\\n\t\t\\midrule\n\t\t\\multicolumn{4}{@{}l}{\\emph{Coding, nano-agent}}\\\\\n\t\tStratified trace & 0.99 & 0.89 [0.24--1.00] & 0.74 [0.26--0.86]\\\\\n\t\tWhole-run trace & 0.99 & 0.89 [0.23--1.00] & 0.75 [0.18--0.86]\\\\\n\t\tAnchored trace & -- & -- & 0.99 [0.66--1.00]\\\\\n\t\tOutcome & -- & -- & 1.00 [1.00--1.00]\\\\",
+  "context": " of\\\\capability}\\\\\n\t\t\\midrule\n\t\t\\multicolumn{4}{@{}l}{\\emph{Security}}\\\\\n\t\tStratified trace & 1.00 & 0.65 [0.38--0.91] & 0.55 [0.46--0.65]\\\\\n\t\tPooled trace & 1.00 & 0.66 [0.38--0.93] & 0.56 [0.48--0.65]\\\\\n\t\tFingerprint & 1.00 & 0.59 [0.32--0.86] & 0.52 [0.45--0.61]\\\\\n\t\tAnchored trace & -- & -- & 0.95 [0.77--1.00]\\\\\n\t\tOutcome & -- & -- & 1.00 [1.00--1.00]\\\\\n\t\t\\midrule\n\t\t\\multicolumn{4}{@{}l}{\\emph{Coding, nano-agent}}\\\\\n\t\tStratified trace & 0.99 & 0.89 [0.24--1.00] & 0.74 [0.26--0.86]\\\\\n\t\tWhole-run trace & 0.99 & 0.89 [0.23--1.00] & 0.75 [0.18--0.86]\\\\\n\t\tAnchored trace & -- & -- & 0.99 [0.66--1.00]\\\\\n\t\tOutcome & -- & -- & 1.00 [1.00--1.00]\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "'%.0f'%S['auc'][ST]['large difference, estimate']['n'][0]",
+  "text": "56",
+  "context": ", unordered pairs (on average 56 against 10 pairs in"
+ },
+ {
+  "expr": "'%.0f'%S['auc'][ST]['large difference, estimate']['n'][1]",
+  "text": "10",
+  "context": " pairs (on average 56 against 10 pairs in security, "
+ },
+ {
+  "expr": "'%.0f'%N['auc'][ST]['large difference, estimate']['n'][0]",
+  "text": "11",
+  "context": "against 10 pairs in security, 11 against 4 in coding"
+ },
+ {
+  "expr": "'%.0f'%N['auc'][ST]['large difference, estimate']['n'][1]",
+  "text": "4",
+  "context": "pairs in security, 11 against 4 in coding). Loss: m"
+ },
+ {
+  "expr": "a(S['auc'][ST]['large difference, estimate'])",
+  "text": "0.65 [0.38--0.91]",
+  "context": "either direction, its AUC was 0.65 [0.38--0.91] in security and 0.8"
+ },
+ {
+  "expr": "a(N['auc'][ST]['large difference, estimate'])",
+  "text": "0.89 [0.24--1.00]",
+  "context": " [0.38--0.91] in security and 0.89 [0.24--1.00] for nano-agent, and"
+ },
+ {
+  "expr": "a(S['auc'][ST]['loss, established'])",
+  "text": "0.55 [0.46--0.65]",
+  "context": "nclude 0.5. For losses it was 0.55 [0.46--0.65] and 0.75 [0.18--0.8"
+ },
+ {
+  "expr": "a(N['auc'][WR]['loss, established'])",
+  "text": "0.75 [0.18--0.86]",
+  "context": " it was 0.55 [0.46--0.65] and 0.75 [0.18--0.86] (whole-run statisti"
+ },
+ {
+  "expr": "a(E['auc'][ST]['loss, established'])",
+  "text": "0.56 [0.24--0.80]",
+  "context": "6] (whole-run statistic), and 0.56 [0.24--0.80] for R2E-Gym, again "
+ },
+ {
+  "expr": "a(min((x['auc'][OU]['loss, established'] for x in (S,N,E)),key=lambda v:v['auc']))",
+  "text": "0.99 [0.98--1.00]",
+  "context": "me statistic reached at least 0.99 [0.98--1.00]. A useful relation "
+ },
+ {
+  "expr": "temp()",
+  "text": "\t\tQwen3-32B & $-0.02$ & 100.0 & 100.0 & 0.0 & 0.0\\\\\n\t\tDeepSWE-preview & $+1.20$ & 100.0 & 100.0 & 0.0 & 44.4\\\\\n\t\tDevstral-2 & $+0.28$ & 97.2 & 36.7 & 0.0 & 0.0\\\\",
+  "context": " & 0$\\to$default\\\\\n\t\t\\midrule\n\t\tQwen3-32B & $-0.02$ & 100.0 & 100.0 & 0.0 & 0.0\\\\\n\t\tDeepSWE-preview & $+1.20$ & 100.0 & 100.0 & 0.0 & 44.4\\\\\n\t\tDevstral-2 & $+0.28$ & 97.2 & 36.7 & 0.0 & 0.0\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "q(r5['whole_run_test'][2]['alarm_5v5'])",
+  "text": "37",
+  "context": " always for two models and in 37\\% of draws for Devs"
+ },
+ {
+  "expr": "p(r2['prompts']['by_label']['none']['turns'])",
+  "text": "70.3",
+  "context": "s, a test on turns alarmed in 70.3\\% and the outcome t"
+ },
+ {
+  "expr": "p(r2['prompts']['by_label']['none']['outcome'])",
+  "text": "6.9",
+  "context": "0.3\\% and the outcome test in 6.9\\%. Two pairs, both "
+ },
+ {
+  "expr": "sum(TA['tasks'].values())",
+  "text": "278",
+  "context": ". Four models solved the same 278 tasks (50 airline, "
+ },
+ {
+  "expr": "TA['tasks']['airline']",
+  "text": "50",
+  "context": "ls solved the same 278 tasks (50 airline, 114 retail"
+ },
+ {
+  "expr": "TA['tasks']['retail']",
+  "text": "114",
+  "context": "e same 278 tasks (50 airline, 114 retail, 114 telecom"
+ },
+ {
+  "expr": "TA['tasks']['telecom']",
+  "text": "114",
+  "context": "asks (50 airline, 114 retail, 114 telecom) four times"
+ },
+ {
+  "expr": "taupass()",
+  "text": "\t\tClaude 3.7 Sonnet & 50.0 & 78.7 & 49.3 & 61.5 & 37.8\\\\\n\t\tGPT-4.1 & 56.0 & 74.1 & 34.2 & 54.5 & 34.9\\\\\n\t\tGPT-4.1 mini & 50.5 & 66.0 & 43.9 & 54.1 & 47.5\\\\\n\t\to4-mini & 59.0 & 71.5 & 42.1 & 57.2 & 39.2\\\\",
+  "context": "ll & Mixed tasks\\\\\n\t\t\\midrule\n\t\tClaude 3.7 Sonnet & 50.0 & 78.7 & 49.3 & 61.5 & 37.8\\\\\n\t\tGPT-4.1 & 56.0 & 74.1 & 34.2 & 54.5 & 34.9\\\\\n\t\tGPT-4.1 mini & 50.5 & 66.0 & 43.9 & 54.1 & 47.5\\\\\n\t\to4-mini & 59.0 & 71.5 & 42.1 & 57.2 & 39.2\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "taualarm()",
+  "text": "\t\tStratified trace & 0.0 & 5.6 & 94.7 & 94.7 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0\\\\\n\t\tPooled trace & 0.0 & 0.2 & 96.4 & 96.4 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0\\\\\n\t\tAnchored trace & 12.5 & 4.9 & 25.8 & 25.8 & 28.3 & 28.3 & 38.1 & 38.1 & 3.3 & 16.7 & 50.0\\\\\n\t\tOutcome test & 0.0 & 4.5 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 5.0 & 38.3 & 100.0\\\\",
+  "context": "l. & cal. & cal.\\\\\n\t\t\\midrule\n\t\tStratified trace & 0.0 & 5.6 & 94.7 & 94.7 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0\\\\\n\t\tPooled trace & 0.0 & 0.2 & 96.4 & 96.4 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0\\\\\n\t\tAnchored trace & 12.5 & 4.9 & 25.8 & 25.8 & 28.3 & 28.3 & 38.1 & 38.1 & 3.3 & 16.7 & 50.0\\\\\n\t\tOutcome test & 0.0 & 4.5 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 5.0 & 38.3 & 100.0\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "p(TA['replacement']['same outcome|0.25']['replaced'])",
+  "text": "17.8",
+  "context": "dered pairs, 30 samples each; 17.8\\%, 35.4\\% and 70.8\\"
+ },
+ {
+  "expr": "p(TA['replacement']['same outcome|0.5']['replaced'])",
+  "text": "35.4",
+  "context": "irs, 30 samples each; 17.8\\%, 35.4\\% and 70.8\\% of the"
+ },
+ {
+  "expr": "p(TA['replacement']['same outcome|1']['replaced'])",
+  "text": "70.8",
+  "context": "ples each; 17.8\\%, 35.4\\% and 70.8\\% of the runs could"
+ },
+ {
+  "expr": "word(TA['replacement']['loss|0.5']['pairs'])",
+  "text": "two",
+  "context": "could be replaced. Loss: only two pairs are at least "
+ },
+ {
+  "expr": "'%.2f'%TA['matched'][ST]['planned_pairs_auc']",
+  "text": "0.48",
+  "context": "ginal rule alone, the AUC was 0.48 (stratified), 0.49 "
+ },
+ {
+  "expr": "'%.2f'%TA['matched'][PO]['planned_pairs_auc']",
+  "text": "0.49",
+  "context": "he AUC was 0.48 (stratified), 0.49 (pooled), 0.53 (anc"
+ },
+ {
+  "expr": "'%.2f'%TA['matched'][AN]['planned_pairs_auc']",
+  "text": "0.53",
+  "context": " (stratified), 0.49 (pooled), 0.53 (anchored) and 1.00"
+ },
+ {
+  "expr": "'%.2f'%TA['matched'][OU]['planned_pairs_auc']",
+  "text": "1.00",
+  "context": "(pooled), 0.53 (anchored) and 1.00 (outcome). With fou"
+ },
+ {
+  "expr": "policy()",
+  "text": "\t\tGPT-4.1 & 34.2 & 51.8 & $-21.6$ to $-13.5$ & 0.001 & $-7.6$\\\\\n\t\to4-mini & 42.1 & 59.4 & $-21.4$ to $-13.3$ & 0.001 & $-7.5$\\\\",
+  "context": "$p$-value & loss\\\\\n\t\t\\midrule\n\t\tGPT-4.1 & 34.2 & 51.8 & $-21.6$ to $-13.5$ & 0.001 & $-7.6$\\\\\n\t\to4-mini & 42.1 & 59.4 & $-21.4$ to $-13.3$ & 0.001 & $-7.5$\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "sens()",
+  "text": "\t\tReference & 87.7 & 24 & 10 scenarios & 76.7 & 33\\\\\n\t\tLoss 5 points & 39.3 & 90 & 20 scenarios & 96.8 & 16\\\\\n\t\tLoss 15 points & 99.6 & 12 & 40 scenarios & 100.0 & 9\\\\\n\t\tLoss 20 points & 100.0 & 8 & Loss spread evenly & 88.2 & 24\\\\\n\t\tAll pass rates 0.3 & 86.1 & 25 & Loss in two & 84.8 & 26\\\\\n\t\tAll pass rates 0.5 & 76.7 & 33 & Dependence 0.25 & 85.1 & 26\\\\\n\t\tAll pass rates 0.7 & 80.1 & 30 & Dependence 0.5 & 84.5 & 27\\\\\n\t\tAll pass rates 0.9 & 95.6 & 17 & Dependence 1 & 78.6 & 32\\\\\n\t\t5 scenarios & 47.5 & 67 & Level 1\\% & 68.3 & 38\\\\",
+  "context": "{Runs\\\\for 80\\%}\\\\\n\t\t\\midrule\n\t\tReference & 87.7 & 24 & 10 scenarios & 76.7 & 33\\\\\n\t\tLoss 5 points & 39.3 & 90 & 20 scenarios & 96.8 & 16\\\\\n\t\tLoss 15 points & 99.6 & 12 & 40 scenarios & 100.0 & 9\\\\\n\t\tLoss 20 points & 100.0 & 8 & Loss spread evenly & 88.2 & 24\\\\\n\t\tAll pass rates 0.3 & 86.1 & 25 & Loss in two & 84.8 & 26\\\\\n\t\tAll pass rates 0.5 & 76.7 & 33 & Dependence 0.25 & 85.1 & 26\\\\\n\t\tAll pass rates 0.7 & 80.1 & 30 & Dependence 0.5 & 84.5 & 27\\\\\n\t\tAll pass rates 0.9 & 95.6 & 17 & Dependence 1 & 78.6 & 32\\\\\n\t\t5 scenarios & 47.5 & 67 & Level 1\\% & 68.3 & 38\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "p(min(W['by_pair'].values()))",
+  "text": "86.9",
+  "context": "behind this line gave between 86.9\\% and 89.6\\% with 3"
+ },
+ {
+  "expr": "p(max(W['by_pair'].values()))",
+  "text": "89.6",
+  "context": " line gave between 86.9\\% and 89.6\\% with 30 runs, and"
+ },
+ {
+  "expr": "q(W['posterior']['lo'])",
+  "text": "83",
+  "context": "r gave 95\\% of values between 83\\% and 92\\%. With 50"
+ },
+ {
+  "expr": "q(W['posterior']['hi'])",
+  "text": "92",
+  "context": "\\% of values between 83\\% and 92\\%. With 500 coding "
+ },
+ {
+  "expr": "'%.0f'%min(v['runs80'] for v in W['power'].values())",
+  "text": "8",
+  "context": "ns for 80\\% power ranged from 8 to 90. The size of "
+ },
+ {
+  "expr": "'%.0f'%max(v['runs80'] for v in W['power'].values())",
+  "text": "90",
+  "context": "r 80\\% power ranged from 8 to 90. The size of the lo"
+ },
+ {
+  "expr": "p(W['false_alarm_dependent']['0'])",
+  "text": "4.0",
+  "context": "alse alarms of the test, from 4.0\\% to 11.2\\% for the"
+ },
+ {
+  "expr": "p(W['false_alarm_dependent']['1.0'])",
+  "text": "11.2",
+  "context": "ms of the test, from 4.0\\% to 11.2\\% for the strongest"
+ },
+ {
+  "expr": "release()",
+  "text": "\t\tnone & 0.1\\,/\\,48.4 & 0.0\\,/\\,75.3 & 0.0\\,/\\,91.6 & 0.0\\,/\\,96.8 & 0.0\\,/\\,99.5\\\\\n\t\t5 points & 0.3\\,/\\,12.0 & 0.2\\,/\\,33.9 & 0.0\\,/\\,62.0 & 0.0\\,/\\,74.8 & 0.0\\,/\\,87.5\\\\\n\t\t10 points & 2.3\\,/\\,2.1 & 3.0\\,/\\,3.1 & 3.6\\,/\\,4.1 & 3.8\\,/\\,4.3 & 4.1\\,/\\,4.5\\\\\n\t\t15 points & 14.2\\,/\\,0.3 & 30.5\\,/\\,0.1 & 55.6\\,/\\,0.0 & 71.6\\,/\\,0.0 & 87.9\\,/\\,0.0\\\\\n\t\t20 points & 43.8\\,/\\,0.0 & 77.4\\,/\\,0.0 & 95.8\\,/\\,0.0 & 99.1\\,/\\,0.0 & 100.0\\,/\\,0.0\\\\\n\t\t30 points & 93.7\\,/\\,0.0 & 99.8\\,/\\,0.0 & 100.0\\,/\\,0.0 & 100.0\\,/\\,0.0 & 100.0\\,/\\,0.0\\\\",
+  "context": "0 & 20 & 30 & 50\\\\\n\t\t\\midrule\n\t\tnone & 0.1\\,/\\,48.4 & 0.0\\,/\\,75.3 & 0.0\\,/\\,91.6 & 0.0\\,/\\,96.8 & 0.0\\,/\\,99.5\\\\\n\t\t5 points & 0.3\\,/\\,12.0 & 0.2\\,/\\,33.9 & 0.0\\,/\\,62.0 & 0.0\\,/\\,74.8 & 0.0\\,/\\,87.5\\\\\n\t\t10 points & 2.3\\,/\\,2.1 & 3.0\\,/\\,3.1 & 3.6\\,/\\,4.1 & 3.8\\,/\\,4.3 & 4.1\\,/\\,4.5\\\\\n\t\t15 points & 14.2\\,/\\,0.3 & 30.5\\,/\\,0.1 & 55.6\\,/\\,0.0 & 71.6\\,/\\,0.0 & 87.9\\,/\\,0.0\\\\\n\t\t20 points & 43.8\\,/\\,0.0 & 77.4\\,/\\,0.0 & 95.8\\,/\\,0.0 & 99.1\\,/\\,0.0 & 100.0\\,/\\,0.0\\\\\n\t\t30 points & 93.7\\,/\\,0.0 & 99.8\\,/\\,0.0 & 100.0\\,/\\,0.0 & 100.0\\,/\\,0.0 & 100.0\\,/\\,0.0\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "p(max(W['release']['10|%d'%k]['passed'] for k in (5,10,20,30,50)))",
+  "text": "4.5",
+  "context": "ongly placed below in at most 4.5\\% of cases. With 30"
+ },
+ {
+  "expr": "p(W['release']['15|30']['regression'])",
+  "text": "71.6",
+  "context": "f 15 points is established in 71.6\\% and a loss of 20 "
+ },
+ {
+  "expr": "p(W['release']['20|30']['regression'])",
+  "text": "99.1",
+  "context": "\\% and a loss of 20 points in 99.1\\%. An unchanged age"
+ },
+ {
+  "expr": "p(W['release']['0|10']['passed'])",
+  "text": "75.3",
+  "context": "own to be below the margin in 75.3\\% of cases with ten"
+ },
+ {
+  "expr": "p(W['release']['0|30']['passed'])",
+  "text": "96.8",
+  "context": "\\% of cases with ten runs and 96.8\\% with 30. An accep"
+ },
+ {
+  "expr": "p(W['release']['5|30']['passed'])",
+  "text": "74.8",
+  "context": " shown to be below it in only 74.8\\% even with 30 runs"
+ },
+ {
+  "expr": "p(V2['accept unchanged scenario']['0.5|20'])",
+  "text": "56.9",
+  "context": "o lose less than 30 points in 56.9\\% of cases if its p"
+ },
+ {
+  "expr": "p(V2['accept unchanged scenario']['0.5|40'])",
+  "text": "84.3",
+  "context": "e is 0.5, and with 40 runs in 84.3\\%. Teams that accep"
+ },
+ {
+  "expr": "HS['Holm']['comparisons']",
+  "text": "15",
+  "context": "ns with 50 runs per scenario, 15 ordered comparisons"
+ },
+ {
+  "expr": "word(HS['Holm']['found'])",
+  "text": "six",
+  "context": "ed rate that did not fall. In six of them, Holm's pro"
+ },
+ {
+  "expr": "'%.2f'%HS['Holm']['by_chance']",
+  "text": "0.35",
+  "context": "mon pass probability. It gave 0.35 such comparisons in"
+ },
+ {
+  "expr": "p(W['scenario']['50']['BH']['mixed'])",
+  "text": "6.1",
+  "context": "ged an unaffected scenario in 6.1\\% of cases when oth"
+ },
+ {
+  "expr": "p(W['scenario']['50']['Holm']['mixed'])",
+  "text": "1.7",
+  "context": "locking rule needs. Holm kept 1.7\\% at almost no loss"
+ },
+ {
+  "expr": "holmt()",
+  "text": "\t\tBenjamini--Hochberg & 2.3 & 6.1 & 22.9 & 73.9\\\\\n\t\tHolm & 2.3 & 1.7 & 22.8 & 73.7\\\\\n\t\tGlobal first, then Holm & 0.5 & 1.7 & 5.8 & 24.1\\\\\n\t\tSplit level & 1.2 & 0.7 & 14.6 & 66.7\\\\",
+  "context": "0 runs & 50 runs\\\\\n\t\t\\midrule\n\t\tBenjamini--Hochberg & 2.3 & 6.1 & 22.9 & 73.9\\\\\n\t\tHolm & 2.3 & 1.7 & 22.8 & 73.7\\\\\n\t\tGlobal first, then Holm & 0.5 & 1.7 & 5.8 & 24.1\\\\\n\t\tSplit level & 1.2 & 0.7 & 14.6 & 66.7\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "'%.1f'%(100*exdiff())",
+  "text": "2.0",
+  "context": "alarm rate moved by more than 2.0 points, and alarms "
+ },
+ {
+  "expr": "p(exmax())",
+  "text": "5.1",
+  "context": "unchanged agents were at most 5.1\\%. Fig.~\\ref{fig:al"
+ },
+ {
+  "expr": "e(U4S['quiet|changed|outcome'])",
+  "text": "85.9\\% [75--95]",
+  "context": "largest outcome drop detected 85.9\\% [75--95] of security regress"
+ },
+ {
+  "expr": "e(U4S['quiet|changed|uniform, one stage'])",
+  "text": "67.9\\% [51--85]",
+  "context": "security regressions, against 67.9\\% [51--85] when the same runs "
+ },
+ {
+  "expr": "e(U4C['quiet|changed|outcome'])",
+  "text": "76.7\\% [39--88]",
+  "context": " runs were spread evenly, and 76.7\\% [39--88] against 20.8\\% [12-"
+ },
+ {
+  "expr": "e(U4C['quiet|changed|uniform, one stage'])",
+  "text": "20.8\\% [12--25]",
+  "context": ", and 76.7\\% [39--88] against 20.8\\% [12--25] for coding. The kno"
+ },
+ {
+  "expr": "p(U4S['quiet|changed|known location']['est'])",
+  "text": "89.7",
+  "context": "tion, which is a limit, gives 89.7\\% and 97.2\\%.\n\nIf t"
+ },
+ {
+  "expr": "p(U4C['quiet|changed|known location']['est'])",
+  "text": "97.2",
+  "context": " is a limit, gives 89.7\\% and 97.2\\%.\n\nIf the update c"
+ },
+ {
+  "expr": "'%.1f'%(-100*U4S['quiet difference']['est'])",
+  "text": "2.8",
+  "context": "than outcomes in security, by 2.8 points (interval 0."
+ },
+ {
+  "expr": "'%.1f'%(-100*U4S['quiet difference']['hi'])",
+  "text": "0.6",
+  "context": "rity, by 2.8 points (interval 0.6--5.6), and not dist"
+ },
+ {
+  "expr": "'%.1f'%(-100*U4S['quiet difference']['lo'])",
+  "text": "5.6",
+  "context": " by 2.8 points (interval 0.6--5.6), and not distingui"
+ },
+ {
+  "expr": "p(U4S['busy|changed|trace shift']['est'])",
+  "text": "69.0",
+  "context": "lsewhere, trace shift fell to 69.0\\% for security and "
+ },
+ {
+  "expr": "p(U4C['busy|changed|trace shift']['est'])",
+  "text": "23.8",
+  "context": "ll to 69.0\\% for security and 23.8\\% for coding, close"
+ },
+ {
+  "expr": "p(U4S['busy|changed|outcome']['est'])",
+  "text": "86.2",
+  "context": " ranking by outcome stayed at 86.2\\% and 75.4\\%. On th"
+ },
+ {
+  "expr": "p(U4C['busy|changed|outcome']['est'])",
+  "text": "75.4",
+  "context": " outcome stayed at 86.2\\% and 75.4\\%. On the same vers"
+ },
+ {
+  "expr": "'%.1f'%(100*U4S['busy difference']['est'])",
+  "text": "17.2",
+  "context": "airs, outcomes were better by 17.2 (interval 9--25) an"
+ },
+ {
+  "expr": "ci(U4S['busy difference'])",
+  "text": "9--25",
+  "context": "were better by 17.2 (interval 9--25) and 51.6 (32--62) "
+ },
+ {
+  "expr": "'%.1f'%(100*U4C['busy difference']['est'])",
+  "text": "51.6",
+  "context": " by 17.2 (interval 9--25) and 51.6 (32--62) points. Th"
+ },
+ {
+  "expr": "ci(U4C['busy difference'])",
+  "text": "32--62",
+  "context": ".2 (interval 9--25) and 51.6 (32--62) points. The anchor"
+ },
+ {
+  "expr": "p(U4S['busy|changed|anchored trace']['est'])",
+  "text": "79.9",
+  "context": " anchored score fell less, to 79.9\\% and 62.8\\%.\n\n\\tex"
+ },
+ {
+  "expr": "p(U4C['busy|changed|anchored trace']['est'])",
+  "text": "62.8",
+  "context": "core fell less, to 79.9\\% and 62.8\\%.\n\n\\textbf{With wh"
+ },
+ {
+  "expr": "e(RW['busy|changed|outcome'])",
+  "text": "64.8\\% [25--80]",
+  "context": "oad change, outcomes detected 64.8\\% [25--80] and trace shift 22."
+ },
+ {
+  "expr": "e(RW['busy|changed|trace shift'])",
+  "text": "22.5\\% [6--32]",
+  "context": ".8\\% [25--80] and trace shift 22.5\\% [6--32]. The anchored score"
+ },
+ {
+  "expr": "e(RW['busy|changed|anchored trace'])",
+  "text": "69.5\\% [12--89]",
+  "context": "32]. The anchored score, with 69.5\\% [12--89], was not worse than"
+ },
+ {
+  "expr": "p(max(v['est'] for k,v in RW.items() if '|unchanged|' in k and 'uniform' not in k))",
+  "text": "5.0",
+  "context": "unchanged agents were at most 5.0\\% for the ranking r"
+ },
+ {
+  "expr": "stress2(True)",
+  "text": "\t\tRecorded rates & 0.0 & 0.0 & 0.2 & 4.7 & 0.0 & 0.0 & 0.2 & 4.7 & 34.8 & 434\\\\\n\t\tRates moved inward & 0.0 & 0.0 & 0.1 & 4.7 & 0.0 & 0.0 & 0.1 & 4.7 & 39.3 & 484\\\\\n\t\tOwn run effects 0.5 & 0.1 & 0.7 & 0.3 & 7.3 & 0.1 & 0.7 & 0.3 & 7.3 & 36.0 & 474\\\\\n\t\tOwn run effects 1 & 0.2 & 1.3 & 0.5 & 12.7 & 0.2 & 1.3 & 0.5 & 12.7 & 36.7 & 472\\\\\n\t\tShared run effects 1 & 0.0 & 0.0 & 0.2 & 6.7 & 0.0 & 0.0 & 0.2 & 6.7 & 37.1 & 482\\\\\n\t\tRates from posterior & 0.0 & 0.0 & 0.1 & 3.3 & 0.0 & 0.0 & 0.1 & 3.3 & 35.4 & 466\\\\\n\t\t\\midrule\n\t\tCandidate shifted $-0.5$ & 8.3 & 36.7 & 0.0 & 0.0 & 0.1 & 0.3 & 0.1 & 4.0 & 21.7 & 423\\\\\n\t\tCandidate shifted $+0.5$ & 0.0 & 0.0 & 8.4 & 95.3 & 0.1 & 2.0 & 0.1 & 3.3 & 45.5 & 452\\\\\n\t\tBoth shifted $-0.5$ & 0.1 & 1.3 & 0.0 & 1.3 & 0.1 & 0.7 & 0.0 & 1.3 & 32.9 & 449\\\\\n\t\t\\midrule\n\t\t$\\delta_g=5$ points & 0.0 & 0.0 & 0.4 & 7.3 & 0.0 & 0.0 & 0.4 & 7.3 & 28.5 & 463\\\\\n\t\t$\\delta_g=15$ points & 0.0 & 1.3 & 0.0 & 0.7 & 0.0 & 1.3 & 0.0 & 0.7 & 47.6 & 471\\\\\n\t\t$\\delta_\\ell=20$ points & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 39.5 & 484\\\\\n\t\t$\\delta_\\ell=40$ points & 0.0 & 0.7 & 0.6 & 7.3 & 0.0 & 0.7 & 0.6 & 7.3 & 35.8 & 477\\\\",
+  "context": "rm{INC}}$ & Runs\\\\\n\t\t\\midrule\n\t\tRecorded rates & 0.0 & 0.0 & 0.2 & 4.7 & 0.0 & 0.0 & 0.2 & 4.7 & 34.8 & 434\\\\\n\t\tRates moved inward & 0.0 & 0.0 & 0.1 & 4.7 & 0.0 & 0.0 & 0.1 & 4.7 & 39.3 & 484\\\\\n\t\tOwn run effects 0.5 & 0.1 & 0.7 & 0.3 & 7.3 & 0.1 & 0.7 & 0.3 & 7.3 & 36.0 & 474\\\\\n\t\tOwn run effects 1 & 0.2 & 1.3 & 0.5 & 12.7 & 0.2 & 1.3 & 0.5 & 12.7 & 36.7 & 472\\\\\n\t\tShared run effects 1 & 0.0 & 0.0 & 0.2 & 6.7 & 0.0 & 0.0 & 0.2 & 6.7 & 37.1 & 482\\\\\n\t\tRates from posterior & 0.0 & 0.0 & 0.1 & 3.3 & 0.0 & 0.0 & 0.1 & 3.3 & 35.4 & 466\\\\\n\t\t\\midrule\n\t\tCandidate shifted $-0.5$ & 8.3 & 36.7 & 0.0 & 0.0 & 0.1 & 0.3 & 0.1 & 4.0 & 21.7 & 423\\\\\n\t\tCandidate shifted $+0.5$ & 0.0 & 0.0 & 8.4 & 95.3 & 0.1 & 2.0 & 0.1 & 3.3 & 45.5 & 452\\\\\n\t\tBoth shifted $-0.5$ & 0.1 & 1.3 & 0.0 & 1.3 & 0.1 & 0.7 & 0.0 & 1.3 & 32.9 & 449\\\\\n\t\t\\midrule\n\t\t$\\delta_g=5$ points & 0.0 & 0.0 & 0.4 & 7.3 & 0.0 & 0.0 & 0.4 & 7.3 & 28.5 & 463\\\\\n\t\t$\\delta_g=15$ points & 0.0 & 1.3 & 0.0 & 0.7 & 0.0 & 1.3 & 0.0 & 0.7 & 47.6 & 471\\\\\n\t\t$\\delta_\\ell=20$ points & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 39.5 & 484\\\\\n\t\t$\\delta_\\ell=40$ points & 0.0 & 0.7 & 0.6 & 7.3 & 0.0 & 0.7 & 0.6 & 7.3 & 35.8 & 477\\\\\n\t\t\\bottomrule\\addli"
+ },
+ {
+  "expr": "p(WO['recorded rates']['reference']['first_worst'])",
+  "text": "4.7",
+  "context": "after, the highest rates were 4.7\\% and 3.8\\% (record"
+ },
+ {
+  "expr": "p(WO['recorded rates']['reference']['worst'])",
+  "text": "3.8",
+  "context": " highest rates were 4.7\\% and 3.8\\% (recorded rates),"
+ },
+ {
+  "expr": "p(WO['own run effects 0.5']['reference']['first_worst'])",
+  "text": "7.3",
+  "context": "% and 3.8\\% (recorded rates), 7.3\\% and 5.1\\% (own ru"
+ },
+ {
+  "expr": "p(WO['own run effects 0.5']['reference']['worst'])",
+  "text": "5.1",
+  "context": "% (recorded rates), 7.3\\% and 5.1\\% (own run effects "
+ },
+ {
+  "expr": "p(WO['own run effects 1']['reference']['first_worst'])",
+  "text": "12.7",
+  "context": " 5.1\\% (own run effects 0.5), 12.7\\% and 11.0\\% (own r"
+ },
+ {
+  "expr": "p(WO['own run effects 1']['reference']['worst'])",
+  "text": "11.0",
+  "context": " run effects 0.5), 12.7\\% and 11.0\\% (own run effects "
+ },
+ {
+  "expr": "p(WO['shared run effects 1']['reference']['first_worst'])",
+  "text": "6.7",
+  "context": "d 11.0\\% (own run effects 1), 6.7\\% and 5.5\\% (shared"
+ },
+ {
+  "expr": "p(WO['shared run effects 1']['reference']['worst'])",
+  "text": "5.5",
+  "context": "own run effects 1), 6.7\\% and 5.5\\% (shared run effec"
+ },
+ {
+  "expr": "p(WO['candidate shifted +0.5']['reference']['first_worst'])",
+  "text": "95.3",
+  "context": "% (shared run effects 1), and 95.3\\% and 90.4\\% (candi"
+ },
+ {
+  "expr": "p(WO['candidate shifted +0.5']['reference']['worst'])",
+  "text": "90.4",
+  "context": "un effects 1), and 95.3\\% and 90.4\\% (candidate shifte"
+ },
+ {
+  "expr": "WO['own run effects 1']['reference']['over_5']",
+  "text": "13",
+  "context": " With strong own run effects, 13 of the 25 stayed ab"
+ },
+ {
+  "expr": "e(pw['one lost, one gained|'+PL]['released'])",
+  "text": "56.6\\% [43--68]",
+  "context": "the candidate was released in 56.6\\% [43--68] of cases. Without e"
+ },
+ {
+  "expr": "e(pw['one lost, one gained|'+NE]['released'])",
+  "text": "4.3\\% [0--9]",
+  "context": "arly release the rate fell to 4.3\\% [0--9]. This repair left t"
+ },
+ {
+  "expr": "q(V2['recorded rates']['unacceptable|'+O2]['worst_released'])",
+  "text": "28",
+  "context": "The rule still released up to 28\\% of the candidates"
+ },
+ {
+  "expr": "p(rk(O2,'acceptable','blocked'))",
+  "text": "13.0",
+  "context": "ceptable pair, and it blocked 13.0\\% of the acceptable"
+ },
+ {
+  "expr": "q(V2['recorded rates']['acceptable|'+O2]['worst_blocked'])",
+  "text": "77",
+  "context": "of the acceptable ones, up to 77\\% for a single pair"
+ },
+ {
+  "expr": "p(pc['score|acceptable']['blocked']['est'])",
+  "text": "87.3",
+  "context": "ions.} The score rule blocked 87.3\\% of acceptable can"
+ },
+ {
+  "expr": "p(pc['test against zero|acceptable']['blocked']['est'])",
+  "text": "58.0",
+  "context": "zero, used as a gate, blocked 58.0\\% of them and relea"
+ },
+ {
+  "expr": "p(pw['one lost, one gained|test against zero']['released']['est'])",
+  "text": "92.0",
+  "context": "d 58.0\\% of them and released 92.0\\% of candidates wit"
+ },
+ {
+  "expr": "p(P['trace_gate']['unchanged']['est'])",
+  "text": "4.9",
+  "context": "nly behavior had changed, and 4.9\\% of unchanged ones"
+ },
+ {
+  "expr": "p(P['coding']['loss 0|5']['released']['est'])",
+  "text": "98.2",
+  "context": "changed agent was released in 98.2\\% of cases, a loss "
+ },
+ {
+  "expr": "p(P['coding']['loss 5|5']['blocked']['est'])",
+  "text": "76.5",
+  "context": "ss of 5 points was blocked in 76.5\\% and a loss of 3 p"
+ },
+ {
+  "expr": "p(P['coding']['loss 3|5']['released']['est'])",
+  "text": "5.1",
+  "context": "oints was wrongly released in 5.1\\%. Two stages of 2 "
+ },
+ {
+  "expr": "p(P['coding']['loss 0|2+3']['released']['est'])",
+  "text": "97.5",
+  "context": "o stages of 2 and 3 runs gave 97.5\\%, 71.4\\% and 5.2\\%"
+ },
+ {
+  "expr": "p(P['coding']['loss 5|2+3']['blocked']['est'])",
+  "text": "71.4",
+  "context": " of 2 and 3 runs gave 97.5\\%, 71.4\\% and 5.2\\% with fe"
+ },
+ {
+  "expr": "p(P['coding']['loss 3|2+3']['released']['est'])",
+  "text": "5.2",
+  "context": " runs gave 97.5\\%, 71.4\\% and 5.2\\% with fewer runs. "
+ },
+ {
+  "expr": "p(P['coding']['recorded unchanged|5']['released']['est'])",
+  "text": "96.0",
+  "context": " setting was ever blocked and 96.0\\% passed.\n\n\\textbf{"
+ },
+ {
+  "expr": "q(smax(T2,'acceptable','worst_blocked'))",
+  "text": "1",
+  "context": "y single simulated change was 1\\% false blocks and "
+ },
+ {
+  "expr": "q(smax(T2,'unacceptable','worst_released'))",
+  "text": "5",
+  "context": "ange was 1\\% false blocks and 5\\% false releases fo"
+ },
+ {
+  "expr": "q(smax(O2,'acceptable','worst_blocked'))",
+  "text": "95",
+  "context": "\\% false releases for T2, and 95\\% and 34\\% for the "
+ },
+ {
+  "expr": "q(smax(O2,'unacceptable','worst_released'))",
+  "text": "34",
+  "context": "releases for T2, and 95\\% and 34\\% for the earlier r"
+ },
+ {
+  "expr": "'%.2f'%S['auc'][ST]['loss, established']['auc']",
+  "text": "0.55",
+  "context": "evised classes (exploratory): 0.55, 0.74 and 0.56 & \\e"
+ },
+ {
+  "expr": "'%.2f'%N['auc'][ST]['loss, established']['auc']",
+  "text": "0.74",
+  "context": " classes (exploratory): 0.55, 0.74 and 0.56 & \\emph{no"
+ },
+ {
+  "expr": "'%.2f'%E['auc'][ST]['loss, established']['auc']",
+  "text": "0.56",
+  "context": "(exploratory): 0.55, 0.74 and 0.56 & \\emph{not met}\\\\\n"
+ },
+ {
+  "expr": "p(TA['unchanged'][OU]['trials']['mean'])",
+  "text": "0.0",
+  "context": "V1 & Unchanged, outcome test: 0.0\\% (complete trials)"
+ },
+ {
+  "expr": "p(TA['unchanged'][OU]['random']['mean'])",
+  "text": "4.5",
+  "context": ": 0.0\\% (complete trials) and 4.5\\% (random splits); "
+ },
+ {
+  "expr": "p(ta('same outcome',ST))",
+  "text": "100.0",
+  "context": "2 & Outcomes preserved: trace 100.0\\%, at least 50\\% ex"
+ },
+ {
+  "expr": "p(ta('same outcome',OU))",
+  "text": "0.0",
+  "context": "t 50\\% expected; outcome test 0.0\\%, at most 10\\% exp"
+ },
+ {
+  "expr": "'%.2f'%TA['matched'][ST]['auc']['est']",
+  "text": "0.50",
+  "context": "\\\n\t\tV3 & Matched samples: AUC 0.50 and 0.50 (trace; 0."
+ },
+ {
+  "expr": "'%.2f'%TA['matched'][PO]['auc']['est']",
+  "text": "0.50",
+  "context": "Matched samples: AUC 0.50 and 0.50 (trace; 0.40 to 0.6"
+ },
+ {
+  "expr": "'%.2f'%TA['matched'][OU]['auc']['est']",
+  "text": "0.99",
+  "context": "race; 0.40 to 0.60 expected), 0.99 (outcome; above 0.8"
+ },
+ {
+  "expr": "p(max(smax(T2,'acceptable','blocked'),smax(T2,'unacceptable','released')))",
+  "text": "0.1",
+  "context": "r suites: mean errors at most 0.1\\%; limit 5\\% & met\\"
+ },
+ {
+  "expr": "'%.2f'%N['auc'][ST]['loss, established']['auc']",
+  "text": "0.74",
+  "context": "ns and the strict class it is 0.74, above it (Table~\\r"
+ }
+]

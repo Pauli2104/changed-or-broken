@@ -1,0 +1,119 @@
+coverage_security {5: {'false_regression': 0.02084745762711865, 'false_pass': 0.01938135593220339, 'worst': [0.049, 0.049], 'pairs': 59}, 10: {'false_regression': 0.027635593220338973, 'false_pass': 0.030254237288135588, 'worst': [0.051, 0.0525], 'pairs': 59}, 20: {'false_regression': 0.03434745762711863, 'false_pass': 0.03866949152542374, 'worst': [0.054, 0.0555], 'pairs': 59}, 30: {'false_regression': 0.03748305084745763, 'false_pass': 0.04259322033898306, 'worst': [0.0595, 0.053], 'pairs': 59}}
+coverage_coding {2: {'false_regression': 0.04900000000000001, 'false_pass': 0.051690476190476196, 'worst': [0.0585, 0.059], 'pairs': 21}, 3: {'false_regression': 0.05164285714285716, 'false_pass': 0.050071428571428565, 'worst': [0.063, 0.0645], 'pairs': 21}, 5: {'false_regression': 0.05038095238095238, 'false_pass': 0.05123809523809525, 'worst': [0.0605, 0.06], 'pairs': 21}, 10: {'false_regression': 0.05061904761904762, 'false_pass': 0.04850000000000001, 'worst': [0.0635, 0.0575], 'pairs': 21}}
+unchanged {'global_loss': [0.0, 0.0, 0.0], 'local_loss': 0.0, 'unacceptable': 0.0, 'n': 12}
+loss 5 {'global_loss': [0.0499999999999999, 0.04999999999999998, 0.05000000000000008], 'local_loss': 0.16974272845277008, 'unacceptable': 0.14516129032258066, 'n': 62}
+loss 10 {'global_loss': [0.09999999999999994, 0.09999999999999999, 0.10000000000000016], 'local_loss': 0.3018644591533602, 'unacceptable': 1.0, 'n': 59}
+loss 15 {'global_loss': [0.14999999999999994, 0.15, 0.1500000000000001], 'local_loss': 0.36514838549573436, 'unacceptable': 1.0, 'n': 51}
+loss 20 {'global_loss': [0.19999999999999993, 0.20000000000000004, 0.2000000000000001], 'local_loss': 0.45691805204781083, 'unacceptable': 1.0, 'n': 48}
+loss 30 {'global_loss': [0.2999999999999999, 0.30000000000000004, 0.3000000000000001], 'local_loss': 0.5498882501409218, 'unacceptable': 1.0, 'n': 36}
+one scenario lost {'global_loss': [0.03333333333333333, 0.056584362139917695, 0.08333333333333333], 'local_loss': 0.6790123456790124, 'unacceptable': 1.0, 'n': 81}
+one lost, one gained {'global_loss': [-0.049999999999999996, 0.000520833333333333, 0.049999999999999996], 'local_loss': 0.559375, 'unacceptable': 1.0, 'n': 32}
+unchanged|one stage                          n12   block 0.5 [0.3-0.7] rel 97.7 [95.6-99.4] inc 1.8 [0.3-3.7] runs 240 found - glob 0.0 wrongscen 0.5 [0.3-0.7]
+unchanged|reruns in all                      n12   block 0.2 [0.1-0.4] rel 96.3 [93.2-98.8] inc 3.5 [1.0-6.4] runs 143 found - glob 0.0 wrongscen 0.2 [0.1-0.4]
+unchanged|reruns split                       n12   block 0.3 [0.1-0.4] rel 94.7 [90.7-98.0] inc 5.0 [1.8-8.9] runs 143 found - glob 0.0 wrongscen 0.3 [0.1-0.4]
+unchanged|reruns in 4 only                   n12   block 0.2 [0.1-0.3] rel 86.9 [79.6-93.5] inc 12.9 [6.4-20.1] runs 136 found - glob 0.0 wrongscen 0.2 [0.1-0.3]
+unchanged|reruns split, no early release     n12   block 0.3 [0.2-0.5] rel 94.0 [89.6-97.7] inc 5.6 [2.1-10.0] runs 240 found - glob 0.0 wrongscen 0.3 [0.2-0.5]
+unchanged|reruns in 4 only, no early release n12   block 0.5 [0.3-0.7] rel 86.2 [78.6-92.9] inc 13.3 [6.8-20.7] runs 240 found - glob 0.0 wrongscen 0.5 [0.3-0.7]
+unchanged|score                              n12   block 42.0 [34.1-47.2] rel 58.0 [52.8-65.9] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+unchanged|score with tolerance               n12   block 2.3 [1.1-3.9] rel 97.7 [96.1-98.9] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+unchanged|test against zero                  n12   block 2.7 [1.9-3.4] rel 97.3 [96.6-98.1] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 5|one stage                             n62   block 14.7 [6.6-23.8] rel 59.1 [47.9-67.9] inc 26.2 [17.6-37.2] runs 240 found 55.9 [33.5-98.6] glob 0.0 wrongscen 0.1 [0.0-0.2]
+loss 5|reruns in all                         n62   block 8.8 [3.4-16.2] rel 52.9 [42.6-60.0] inc 38.3 [29.5-48.5] runs 205 found 36.7 [19.6-66.6] glob 0.0 wrongscen 0.0 [0.0-0.1]
+loss 5|reruns split                          n62   block 11.1 [4.8-18.2] rel 42.7 [35.4-48.0] inc 46.2 [38.7-53.1] runs 205 found 44.0 [28.7-69.1] glob 0.0 wrongscen 0.0 [0.0-0.1]
+loss 5|reruns in 4 only                      n62   block 17.6 [10.7-26.4] rel 35.9 [29.8-40.9] inc 46.5 [38.1-55.4] runs 194 found 51.7 [43.0-61.9] glob 0.0 wrongscen 0.0 [0.0-0.1]
+loss 5|reruns split, no early release        n62   block 14.5 [6.2-24.0] rel 35.9 [28.9-41.1] inc 49.5 [41.8-56.6] runs 237 found 58.9 [37.2-99.2] glob 0.0 wrongscen 0.0 [0.0-0.1]
+loss 5|reruns in 4 only, no early release    n62   block 26.7 [16.1-38.4] rel 26.6 [20.3-31.4] inc 46.7 [38.5-55.4] runs 237 found 80.2 [62.7-99.9] glob 0.1 wrongscen 0.0 [0.0-0.1]
+loss 5|score                                 n62   block 97.5 [95.1-99.1] rel 2.5 [0.9-4.9] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 5|score with tolerance                  n62   block 53.2 [51.6-54.5] rel 46.8 [45.5-48.4] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 5|test against zero                     n62   block 69.6 [48.4-84.7] rel 30.4 [15.3-51.6] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 10|one stage                            n59   block 45.4 [32.5-59.4] rel 2.8 [2.1-3.5] inc 51.8 [38.0-64.8] runs 240 found 62.1 [45.6-82.4] glob 3.5 wrongscen 0.0 [0.0-0.1]
+loss 10|reruns in all                        n59   block 35.1 [21.9-50.3] rel 2.5 [1.8-3.2] inc 62.4 [47.4-75.8] runs 223 found 44.4 [32.0-58.2] glob 2.2 wrongscen 0.1 [0.0-0.2]
+loss 10|reruns split                         n59   block 40.8 [27.2-55.6] rel 2.1 [1.5-2.8] inc 57.1 [42.3-71.0] runs 223 found 52.8 [41.6-64.7] glob 1.9 wrongscen 0.0 [0.0-0.1]
+loss 10|reruns in 4 only                     n59   block 63.4 [50.3-77.3] rel 2.9 [2.2-3.7] inc 33.7 [19.8-47.0] runs 220 found 67.2 [54.5-79.6] glob 3.0 wrongscen 0.0 [0.0-0.1]
+loss 10|reruns split, no early release       n59   block 41.8 [29.0-56.9] rel 0.8 [0.5-1.2] inc 57.3 [42.4-70.3] runs 225 found 53.2 [42.6-65.4] glob 1.9 wrongscen 0.0 [0.0-0.1]
+loss 10|reruns in 4 only, no early release   n59   block 65.5 [51.7-79.8] rel 1.1 [0.6-1.5] inc 33.4 [19.5-47.1] runs 223 found 68.6 [57.3-79.8] glob 2.8 wrongscen 0.0 [0.0-0.1]
+loss 10|score                                n59   block 100.0 [99.9-100.0] rel 0.0 [0.0-0.1] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 10|score with tolerance                 n59   block 97.9 [96.1-99.1] rel 2.1 [0.9-3.9] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 10|test against zero                    n59   block 96.8 [93.4-99.1] rel 3.2 [0.9-6.6] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 15|one stage                            n51   block 83.8 [77.6-89.7] rel 0.0 [0.0-0.1] inc 16.2 [10.2-22.4] runs 240 found 56.5 [45.2-78.2] glob 56.7 wrongscen 0.0 [0.0-0.1]
+loss 15|reruns in all                        n51   block 71.7 [62.8-79.5] rel 0.0 [0.0-0.1] inc 28.2 [20.4-37.2] runs 201 found 32.8 [24.4-46.6] glob 41.2 wrongscen 0.0 [0.0-0.1]
+loss 15|reruns split                         n51   block 75.3 [64.4-85.4] rel 0.0 [0.0-0.1] inc 24.6 [14.6-35.6] runs 202 found 40.3 [31.8-52.9] glob 34.3 wrongscen 0.0 [0.0-0.0]
+loss 15|reruns in 4 only                     n51   block 93.1 [87.5-97.5] rel 0.1 [0.0-0.2] inc 6.8 [2.4-12.4] runs 193 found 49.1 [43.1-55.7] glob 31.1 wrongscen 0.0 [0.0-0.1]
+loss 15|reruns split, no early release       n51   block 76.1 [65.2-86.1] rel 0.0 [0.0-0.0] inc 23.9 [13.9-34.8] runs 202 found 40.4 [32.9-52.8] glob 34.9 wrongscen 0.0 [0.0-0.1]
+loss 15|reruns in 4 only, no early release   n51   block 93.5 [88.4-97.9] rel 0.0 [0.0-0.0] inc 6.5 [2.1-11.6] runs 193 found 49.3 [42.9-57.0] glob 30.7 wrongscen 0.0 [0.0-0.0]
+loss 15|score                                n51   block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 15|score with tolerance                 n51   block 100.0 [99.9-100.0] rel 0.0 [0.0-0.1] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 15|test against zero                    n51   block 99.9 [99.7-100.0] rel 0.1 [0.0-0.3] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 20|one stage                            n48   block 99.1 [98.4-99.8] rel 0.0 [0.0-0.0] inc 0.9 [0.2-1.6] runs 240 found 64.9 [54.1-75.3] glob 96.1 wrongscen 0.0 [0.0-0.1]
+loss 20|reruns in all                        n48   block 98.1 [96.9-99.1] rel 0.0 [0.0-0.0] inc 1.9 [0.9-3.1] runs 150 found 22.8 [14.8-31.3] glob 89.9 wrongscen 0.0 [0.0-0.0]
+loss 20|reruns split                         n48   block 98.1 [96.6-99.4] rel 0.0 [0.0-0.0] inc 1.9 [0.6-3.4] runs 151 found 26.4 [19.0-34.0] glob 86.9 wrongscen 0.0 [0.0-0.0]
+loss 20|reruns in 4 only                     n48   block 99.7 [99.4-100.0] rel 0.0 [0.0-0.0] inc 0.3 [0.0-0.6] runs 142 found 25.6 [18.3-32.7] glob 78.1 wrongscen 0.0 [0.0-0.0]
+loss 20|reruns split, no early release       n48   block 98.0 [96.6-99.4] rel 0.0 [0.0-0.0] inc 2.0 [0.6-3.4] runs 151 found 26.3 [18.4-34.8] glob 85.9 wrongscen 0.0 [0.0-0.0]
+loss 20|reruns in 4 only, no early release   n48   block 99.7 [99.2-100.0] rel 0.0 [0.0-0.0] inc 0.3 [0.0-0.8] runs 143 found 26.0 [19.3-32.9] glob 77.5 wrongscen 0.0 [0.0-0.1]
+loss 20|score                                n48   block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 20|score with tolerance                 n48   block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 20|test against zero                    n48   block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 30|one stage                            n36   block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 240 found 76.1 [68.0-84.1] glob 100.0 wrongscen 0.0 [0.0-0.1]
+loss 30|reruns in all                        n36   block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 120 found 18.9 [8.6-29.8] glob 100.0 wrongscen 0.0 [0.0-0.0]
+loss 30|reruns split                         n36   block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 120 found 19.2 [8.9-30.3] glob 100.0 wrongscen 0.0 [0.0-0.0]
+loss 30|reruns in 4 only                     n36   block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 120 found 18.9 [8.4-30.5] glob 99.8 wrongscen 0.0 [0.0-0.0]
+loss 30|reruns split, no early release       n36   block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 120 found 19.0 [8.7-29.8] glob 100.0 wrongscen 0.0 [0.0-0.0]
+loss 30|reruns in 4 only, no early release   n36   block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 120 found 18.8 [8.3-29.9] glob 99.8 wrongscen 0.0 [0.0-0.0]
+loss 30|score                                n36   block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 30|score with tolerance                 n36   block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+loss 30|test against zero                    n36   block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+one scenario lost|one stage                  n81   block 90.7 [82.4-97.7] rel 8.1 [2.0-14.9] inc 1.2 [0.0-3.0] runs 240 found 90.6 [82.2-97.7] glob 0.0 wrongscen 0.5 [0.2-0.8]
+one scenario lost|reruns in all              n81   block 73.8 [62.1-89.6] rel 23.4 [9.9-33.8] inc 2.8 [0.3-5.6] runs 154 found 73.7 [62.0-89.6] glob 0.0 wrongscen 0.2 [0.0-0.3]
+one scenario lost|reruns split               n81   block 75.9 [65.3-89.8] rel 21.3 [9.4-30.5] inc 2.8 [0.4-5.6] runs 154 found 75.8 [65.1-89.8] glob 0.0 wrongscen 0.2 [0.0-0.3]
+one scenario lost|reruns in 4 only           n81   block 73.7 [62.6-87.6] rel 25.2 [11.9-35.9] inc 1.1 [0.0-2.6] runs 147 found 73.7 [62.6-87.5] glob 0.1 wrongscen 0.2 [0.1-0.4]
+one scenario lost|reruns split, no early release n81   block 91.8 [84.5-98.2] rel 5.6 [1.3-10.4] inc 2.7 [0.4-5.5] runs 177 found 91.7 [84.3-98.1] glob 0.0 wrongscen 0.3 [0.1-0.5]
+one scenario lost|reruns in 4 only, no early release n81   block 97.6 [94.3-99.9] rel 1.1 [0.0-2.5] inc 1.2 [0.1-3.2] runs 177 found 97.6 [94.2-99.9] glob 0.1 wrongscen 0.3 [0.1-0.5]
+one scenario lost|score                      n81   block 96.4 [93.4-99.3] rel 3.6 [0.7-6.6] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+one scenario lost|score with tolerance       n81   block 61.9 [48.3-81.7] rel 38.1 [18.3-51.7] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+one scenario lost|test against zero          n81   block 69.0 [48.9-88.8] rel 31.0 [11.2-51.1] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+one lost, one gained|one stage               n32   block 80.1 [67.5-95.8] rel 19.6 [4.2-32.3] inc 0.3 [0.0-0.7] runs 240 found 80.0 [67.2-95.8] glob 0.0 wrongscen 0.5 [0.2-0.8]
+one lost, one gained|reruns in all           n32   block 43.0 [29.8-60.5] rel 56.3 [39.5-69.1] inc 0.7 [0.0-1.7] runs 141 found 42.9 [29.3-60.5] glob 0.0 wrongscen 0.3 [0.0-0.6]
+one lost, one gained|reruns split            n32   block 44.2 [31.7-58.7] rel 55.0 [41.3-67.0] inc 0.8 [0.0-1.9] runs 140 found 44.1 [31.6-58.7] glob 0.0 wrongscen 0.2 [0.0-0.3]
+one lost, one gained|reruns in 4 only        n32   block 42.5 [29.7-57.0] rel 56.6 [42.6-67.7] inc 0.9 [0.1-2.5] runs 135 found 42.4 [29.6-56.9] glob 0.0 wrongscen 0.2 [0.0-0.3]
+one lost, one gained|reruns split, no early release n32   block 82.4 [71.5-96.7] rel 16.6 [3.3-26.8] inc 1.0 [0.0-2.1] runs 202 found 82.3 [71.1-96.7] glob 0.0 wrongscen 0.4 [0.2-0.5]
+one lost, one gained|reruns in 4 only, no early release n32   block 94.6 [88.7-99.5] rel 4.3 [0.2-9.2] inc 1.1 [0.0-3.2] runs 202 found 94.5 [88.6-99.5] glob 0.0 wrongscen 0.3 [0.1-0.5]
+one lost, one gained|score                   n32   block 48.0 [33.3-58.7] rel 52.0 [41.3-66.7] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+one lost, one gained|score with tolerance    n32   block 9.8 [2.8-14.9] rel 90.2 [85.1-97.2] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+one lost, one gained|test against zero       n32   block 8.0 [3.4-12.7] rel 92.0 [87.3-96.6] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+one stage|acceptable                         n65   block 4.9 [2.3-7.2] rel 71.2 [60.8-80.1] inc 23.9 [15.8-33.4] runs 240 found - glob 0.0 wrongscen 0.1 [0.1-0.3]
+reruns in all|acceptable                     n65   block 2.3 [1.1-3.5] rel 63.0 [54.5-71.0] inc 34.7 [27.0-42.8] runs 195 found - glob 0.0 wrongscen 0.1 [0.0-0.1]
+reruns split|acceptable                      n65   block 3.4 [1.6-5.1] rel 54.0 [48.9-60.5] inc 42.6 [36.6-47.6] runs 196 found - glob 0.0 wrongscen 0.1 [0.0-0.1]
+reruns in 4 only|acceptable                  n65   block 8.7 [4.2-12.2] rel 45.5 [40.8-52.4] inc 45.8 [40.2-50.3] runs 185 found - glob 0.0 wrongscen 0.0 [0.0-0.1]
+reruns split, no early release|acceptable    n65   block 4.4 [1.9-6.8] rel 49.8 [44.0-56.9] inc 45.8 [39.8-50.7] runs 240 found - glob 0.0 wrongscen 0.1 [0.0-0.1]
+reruns in 4 only, no early release|acceptable n65   block 13.0 [6.2-18.5] rel 40.9 [36.0-48.7] inc 46.2 [40.4-51.2] runs 240 found - glob 0.1 wrongscen 0.1 [0.1-0.2]
+score|acceptable                             n65   block 87.3 [84.2-87.9] rel 12.7 [12.1-15.8] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+score with tolerance|acceptable              n65   block 43.5 [40.8-44.1] rel 56.5 [55.9-59.2] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+test against zero|acceptable                 n65   block 58.0 [38.9-67.2] rel 42.0 [32.8-61.1] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+one stage|unacceptable                       n316  block 81.7 [78.4-84.6] rel 5.3 [1.6-9.8] inc 13.1 [9.4-16.6] runs 240 found 75.5 [69.7-82.3] glob 35.8 wrongscen 0.2 [0.0-0.4]
+reruns in all|unacceptable                   n316  block 69.0 [62.6-74.2] rel 13.2 [5.7-21.0] inc 17.8 [13.8-21.5] runs 170 found 45.3 [39.9-52.5] glob 32.1 wrongscen 0.1 [0.0-0.2]
+reruns split|unacceptable                    n316  block 71.5 [65.6-76.4] rel 12.3 [5.3-19.5] inc 16.2 [11.8-20.7] runs 170 found 48.6 [43.5-55.1] glob 30.5 wrongscen 0.1 [0.0-0.1]
+reruns in 4 only|unacceptable                n316  block 78.3 [71.9-84.1] rel 13.7 [6.4-20.9] inc 8.0 [4.9-11.6] runs 164 found 50.1 [45.1-56.2] glob 28.8 wrongscen 0.1 [0.0-0.2]
+reruns split, no early release|unacceptable  n316  block 80.2 [77.2-83.4] rel 3.6 [0.9-7.2] inc 16.2 [11.9-20.8] runs 183 found 59.5 [53.8-65.5] glob 30.4 wrongscen 0.1 [0.0-0.2]
+reruns in 4 only, no early release|unacceptable n316  block 91.0 [88.1-93.8] rel 1.0 [0.3-2.1] inc 7.9 [4.9-11.3] runs 180 found 66.1 [59.1-72.0] glob 28.7 wrongscen 0.1 [0.0-0.2]
+score|unacceptable                           n316  block 93.7 [88.0-99.0] rel 6.3 [1.0-12.0] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+score with tolerance|unacceptable            n316  block 79.4 [67.2-91.7] rel 20.6 [8.3-32.8] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+test against zero|unacceptable               n316  block 81.1 [67.3-94.7] rel 18.9 [5.3-32.7] inc 0.0 [0.0-0.0] runs 240 found - glob -1.0 wrongscen -
+{'unchanged': '4.9 [3.8-5.8]', 'behavior only': '100.0 [100.0-100.0]'}
+loss 0|5                   n12  block 0.0 [0.0-0.0] rel 98.2 [97.0-99.4] inc 1.7 [0.6-3.0] runs 5.00
+loss 0|2+3                 n12  block 0.0 [0.0-0.0] rel 97.5 [95.8-98.9] inc 2.5 [1.1-4.2] runs 2.79
+loss 1|5                   n25  block 0.0 [0.0-0.0] rel 81.0 [73.2-87.0] inc 19.0 [13.0-26.8] runs 5.00
+loss 1|2+3                 n25  block 0.0 [0.0-0.1] rel 75.9 [66.0-83.1] inc 24.1 [16.9-33.9] runs 3.79
+loss 2|5                   n23  block 0.2 [0.1-0.4] rel 34.7 [29.2-39.5] inc 65.0 [60.3-70.4] runs 5.00
+loss 2|2+3                 n23  block 0.5 [0.3-0.7] rel 31.4 [26.0-36.2] inc 68.1 [63.4-73.4] runs 4.56
+loss 3|5                   n21  block 5.5 [4.6-6.5] rel 5.1 [4.1-6.2] inc 89.4 [87.6-90.8] runs 5.00
+loss 3|2+3                 n21  block 4.7 [3.6-5.4] rel 5.2 [4.3-6.1] inc 90.2 [88.9-92.0] runs 4.83
+loss 5|5                   n16  block 76.5 [71.2-80.8] rel 0.0 [0.0-0.1] inc 23.5 [19.2-28.7] runs 5.00
+loss 5|2+3                 n16  block 71.4 [63.1-78.6] rel 0.0 [0.0-0.1] inc 28.6 [21.4-36.8] runs 3.88
+loss 8|5                   n15  block 100.0 [100.0-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.0] runs 5.00
+loss 8|2+3                 n15  block 100.0 [99.9-100.0] rel 0.0 [0.0-0.0] inc 0.0 [0.0-0.1] runs 2.11
+recorded unchanged|5       n12  block 0.0 [0.0-0.0] rel 96.0 [93.7-97.8] inc 4.0 [2.2-6.3] runs 5.00
+recorded unchanged|2+3     n12  block 0.0 [0.0-0.0] rel 93.9 [90.4-96.5] inc 6.1 [3.5-9.6] runs 2.92
+
+real	1m33.755s
+user	0m0.045s
+sys	0m0.186s

@@ -1,0 +1,36 @@
+quiet|unchanged|outcome                            alarm 0.008  regressed scenarios found 0.00  n 3900
+quiet|unchanged|outcome, pooled without correction alarm 0.018  regressed scenarios found 0.00  n 3900
+quiet|unchanged|trace shift                        alarm 0.004  regressed scenarios found 0.00  n 3900
+quiet|unchanged|anchored trace                     alarm 0.007  regressed scenarios found 0.00  n 3900
+quiet|unchanged|outcome, then trace shift          alarm 0.008  regressed scenarios found 0.00  n 3900
+quiet|unchanged|outcome, then anchored             alarm 0.008  regressed scenarios found 0.00  n 3900
+quiet|unchanged|known location                     alarm 0.007  regressed scenarios found 0.00  n 3900
+quiet|unchanged|uniform                            alarm 0.007  regressed scenarios found 0.00  n 3900
+quiet|unchanged|uniform, one stage                 alarm 0.015  regressed scenarios found 0.00  n 3900
+quiet|changed|outcome                              alarm 0.859  regressed scenarios found 0.95  n 3900
+quiet|changed|outcome, pooled without correction   alarm 0.895  regressed scenarios found 0.00  n 3900
+quiet|changed|trace shift                          alarm 0.888  regressed scenarios found 1.00  n 3900
+quiet|changed|anchored trace                       alarm 0.839  regressed scenarios found 0.90  n 3900
+quiet|changed|outcome, then trace shift            alarm 0.879  regressed scenarios found 0.99  n 3900
+quiet|changed|outcome, then anchored               alarm 0.869  regressed scenarios found 0.97  n 3900
+quiet|changed|known location                       alarm 0.897  regressed scenarios found 1.00  n 3900
+quiet|changed|uniform                              alarm 0.573  regressed scenarios found 0.00  n 3900
+quiet|changed|uniform, one stage                   alarm 0.679  regressed scenarios found 0.00  n 3900
+busy|unchanged|outcome                             alarm 0.008  regressed scenarios found 0.00  n 3900
+busy|unchanged|outcome, pooled without correction  alarm 0.018  regressed scenarios found 0.00  n 3900
+busy|unchanged|trace shift                         alarm 0.007  regressed scenarios found 0.00  n 3900
+busy|unchanged|anchored trace                      alarm 0.008  regressed scenarios found 0.00  n 3900
+busy|unchanged|outcome, then trace shift           alarm 0.008  regressed scenarios found 0.00  n 3900
+busy|unchanged|outcome, then anchored              alarm 0.008  regressed scenarios found 0.00  n 3900
+busy|unchanged|known location                      alarm 0.006  regressed scenarios found 0.00  n 3900
+busy|unchanged|uniform                             alarm 0.006  regressed scenarios found 0.00  n 3900
+busy|unchanged|uniform, one stage                  alarm 0.016  regressed scenarios found 0.00  n 3900
+busy|changed|outcome                               alarm 0.862  regressed scenarios found 0.94  n 3900
+busy|changed|outcome, pooled without correction    alarm 0.895  regressed scenarios found 0.00  n 3900
+busy|changed|trace shift                           alarm 0.690  regressed scenarios found 0.61  n 3900
+busy|changed|anchored trace                        alarm 0.799  regressed scenarios found 0.81  n 3900
+busy|changed|outcome, then trace shift             alarm 0.868  regressed scenarios found 0.96  n 3900
+busy|changed|outcome, then anchored                alarm 0.869  regressed scenarios found 0.96  n 3900
+busy|changed|known location                        alarm 0.901  regressed scenarios found 1.00  n 3900
+busy|changed|uniform                               alarm 0.581  regressed scenarios found 0.00  n 3900
+busy|changed|uniform, one stage                    alarm 0.686  regressed scenarios found 0.00  n 3900

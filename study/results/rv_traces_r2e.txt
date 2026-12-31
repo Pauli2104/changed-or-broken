@@ -1,0 +1,19 @@
+critical None
+natural bounds relative to the margin|acceptable 19 19 {'Stratified trace': '89.5 [50.0-100.0] loo 83.3-100.0', 'Pooled trace': '89.5 [50.0-100.0] loo 83.3-100.0', 'Anchored trace': '10.5 [0.0-35.3] loo 0.0-15.4', 'Outcome': '5.3 [0.0-23.5] loo 0.0-8.3'}
+natural bounds relative to the margin|ambiguous 2 2 {'Stratified trace': '100.0 [100.0-100.0] loo 100.0-100.0', 'Pooled trace': '100.0 [100.0-100.0] loo 100.0-100.0', 'Anchored trace': '100.0 [100.0-100.0] loo 100.0-100.0', 'Outcome': '100.0 [100.0-100.0] loo 100.0-100.0'}
+natural bounds relative to the margin|material 9 9 {'Stratified trace': '100.0 [100.0-100.0] loo 100.0-100.0', 'Pooled trace': '100.0 [100.0-100.0] loo 100.0-100.0', 'Anchored trace': '100.0 [100.0-100.0] loo 100.0-100.0', 'Outcome': '100.0 [100.0-100.0] loo 100.0-100.0'}
+natural old rule|acceptable 19 19 {'Stratified trace': '89.5 [50.0-100.0] loo 83.3-100.0', 'Pooled trace': '89.5 [50.0-100.0] loo 83.3-100.0', 'Anchored trace': '10.5 [0.0-35.3] loo 0.0-15.4', 'Outcome': '5.3 [0.0-23.5] loo 0.0-8.3'}
+natural old rule|material 11 11 {'Stratified trace': '100.0 [100.0-100.0] loo 100.0-100.0', 'Pooled trace': '100.0 [100.0-100.0] loo 100.0-100.0', 'Anchored trace': '100.0 [100.0-100.0] loo 100.0-100.0', 'Outcome': '100.0 [100.0-100.0] loo 100.0-100.0'}
+natural estimate only|acceptable 19 19 {'Stratified trace': '89.5 [50.0-100.0] loo 83.3-100.0', 'Pooled trace': '89.5 [50.0-100.0] loo 83.3-100.0', 'Anchored trace': '10.5 [0.0-35.3] loo 0.0-15.4', 'Outcome': '5.3 [0.0-23.5] loo 0.0-8.3'}
+natural estimate only|material 11 11 {'Stratified trace': '100.0 [100.0-100.0] loo 100.0-100.0', 'Pooled trace': '100.0 [100.0-100.0] loo 100.0-100.0', 'Anchored trace': '100.0 [100.0-100.0] loo 100.0-100.0', 'Outcome': '100.0 [100.0-100.0] loo 100.0-100.0'}
+{'old_material': 11, 'old_material_now_ambiguous': 2, 'total': 30, 'mean_se': 0.0075674761482431765}
+auc Stratified trace {'large difference, established': '0.61 [0.00-1.00] loo 0.33-1.00 n 9/4', 'large difference, estimate': '0.59 [0.00-1.00] loo 0.33-1.00 n 11/4', 'loss, established': '0.56 [0.24-0.80] loo 0.42-0.65 n 9/19', 'loss, estimate': '0.54 [0.24-0.77] loo 0.42-0.67 n 11/19'}
+auc Pooled trace {'large difference, established': '0.64 [0.10-1.00] loo 0.53-1.00 n 9/4', 'large difference, estimate': '0.64 [0.14-1.00] loo 0.52-1.00 n 11/4', 'loss, established': '0.56 [0.31-0.75] loo 0.52-0.64 n 9/19', 'loss, estimate': '0.55 [0.30-0.78] loo 0.51-0.66 n 11/19'}
+auc Anchored trace {'large difference, established': '0.25 [0.00-0.67] loo 0.00-0.33 n 9/4', 'large difference, estimate': '0.34 [0.00-0.91] loo 0.00-0.48 n 11/4', 'loss, established': '0.95 [0.86-1.00] loo 0.92-1.00 n 9/19', 'loss, estimate': '0.94 [0.77-1.00] loo 0.90-1.00 n 11/19'}
+auc Outcome {'large difference, established': 0.0, 'large difference, estimate': '0.07 [0.00-0.50] loo 0.00-0.14 n 11/4', 'loss, established': '0.99 [0.98-1.00] loo 0.99-1.00 n 9/19', 'loss, estimate': '0.99 [0.98-1.00] loo 0.98-1.00 n 11/19'}
+None
+None
+
+real	0m22.414s
+user	0m0.046s
+sys	0m0.186s

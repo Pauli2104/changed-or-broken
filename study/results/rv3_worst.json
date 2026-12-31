@@ -1,0 +1,182 @@
+{
+ "recorded rates": {
+  "reference": {
+   "changes": 316,
+   "first_worst": 0.04666666666666667,
+   "first_worst_again": 0.036166666666666666,
+   "worst": 0.03816666666666667,
+   "world": "loss 10",
+   "over_5": 0,
+   "selected_from": 0.006666666666666667
+  },
+  "experienced": {
+   "changes": 316,
+   "first_worst": 0.04666666666666667,
+   "first_worst_again": 0.0355,
+   "worst": 0.0355,
+   "world": "loss 10",
+   "over_5": 0,
+   "selected_from": 0.006666666666666667
+  }
+ },
+ "independent": {
+  "reference": {
+   "changes": 275,
+   "first_worst": 0.04666666666666667,
+   "first_worst_again": 0.027333333333333334,
+   "worst": 0.027333333333333334,
+   "world": "loss 10",
+   "over_5": 0,
+   "selected_from": 0.0
+  },
+  "experienced": {
+   "changes": 275,
+   "first_worst": 0.04666666666666667,
+   "first_worst_again": 0.026,
+   "worst": 0.028333333333333332,
+   "world": "loss 10",
+   "over_5": 0,
+   "selected_from": 0.0
+  }
+ },
+ "own run effects 0.5": {
+  "reference": {
+   "changes": 275,
+   "first_worst": 0.07333333333333333,
+   "first_worst_again": 0.051,
+   "worst": 0.051,
+   "world": "loss 10",
+   "over_5": 1,
+   "selected_from": 0.006666666666666667
+  },
+  "experienced": {
+   "changes": 275,
+   "first_worst": 0.07333333333333333,
+   "first_worst_again": 0.050833333333333335,
+   "worst": 0.051833333333333335,
+   "world": "loss 10",
+   "over_5": 2,
+   "selected_from": 0.006666666666666667
+  }
+ },
+ "own run effects 1": {
+  "reference": {
+   "changes": 275,
+   "first_worst": 0.12666666666666668,
+   "first_worst_again": 0.1045,
+   "worst": 0.10983333333333334,
+   "world": "loss 10",
+   "over_5": 13,
+   "selected_from": 0.013333333333333334
+  },
+  "experienced": {
+   "changes": 275,
+   "first_worst": 0.12666666666666668,
+   "first_worst_again": 0.09866666666666667,
+   "worst": 0.10116666666666667,
+   "world": "loss 10",
+   "over_5": 13,
+   "selected_from": 0.013333333333333334
+  }
+ },
+ "shared run effects 1": {
+  "reference": {
+   "changes": 275,
+   "first_worst": 0.06666666666666667,
+   "first_worst_again": 0.0555,
+   "worst": 0.0555,
+   "world": "loss 10",
+   "over_5": 2,
+   "selected_from": 0.006666666666666667
+  },
+  "experienced": {
+   "changes": 275,
+   "first_worst": 0.06666666666666667,
+   "first_worst_again": 0.058,
+   "worst": 0.058,
+   "world": "loss 10",
+   "over_5": 2,
+   "selected_from": 0.006666666666666667
+  }
+ },
+ "rates from posterior": {
+  "reference": {
+   "changes": 301,
+   "first_worst": 0.03333333333333333,
+   "first_worst_again": 0.008333333333333333,
+   "worst": 0.028333333333333332,
+   "world": "loss 10",
+   "over_5": 0,
+   "selected_from": 0.0
+  },
+  "experienced": {
+   "changes": 301,
+   "first_worst": 0.03333333333333333,
+   "first_worst_again": 0.007,
+   "worst": 0.028833333333333332,
+   "world": "loss 10",
+   "over_5": 0,
+   "selected_from": 0.0
+  }
+ },
+ "candidate shifted -0.5": {
+  "reference": {
+   "changes": 275,
+   "first_worst": 0.0,
+   "first_worst_again": 0.0,
+   "worst": 0.0,
+   "world": "loss 10",
+   "over_5": 0,
+   "selected_from": 0.0
+  },
+  "experienced": {
+   "changes": 328,
+   "first_worst": 0.04,
+   "first_worst_again": 0.013666666666666667,
+   "worst": 0.024,
+   "world": "loss 5",
+   "over_5": 0,
+   "selected_from": 0.0
+  }
+ },
+ "candidate shifted +0.5": {
+  "reference": {
+   "changes": 275,
+   "first_worst": 0.9533333333333334,
+   "first_worst_again": 0.9013333333333333,
+   "worst": 0.9036666666666666,
+   "world": "loss 10",
+   "over_5": 25,
+   "selected_from": 0.42
+  },
+  "experienced": {
+   "changes": 186,
+   "first_worst": 0.03333333333333333,
+   "first_worst_again": 0.019,
+   "worst": 0.02033333333333333,
+   "world": "one lost, one gained",
+   "over_5": 0,
+   "selected_from": 0.0
+  }
+ },
+ "both shifted -0.5": {
+  "reference": {
+   "changes": 275,
+   "first_worst": 0.013333333333333334,
+   "first_worst_again": 0.006333333333333333,
+   "worst": 0.006333333333333333,
+   "world": "one lost, one gained",
+   "over_5": 0,
+   "selected_from": 0.0
+  },
+  "experienced": {
+   "changes": 278,
+   "first_worst": 0.013333333333333334,
+   "first_worst_again": 0.008,
+   "worst": 0.008,
+   "world": "one lost, one gained",
+   "over_5": 0,
+   "selected_from": 0.0
+  }
+ }
+}
