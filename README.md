@@ -69,4 +69,4 @@ The manuscript is not part of this repository. Paths to `../paper` in the docume
 
 MIT, see [`LICENSE`](LICENSE). Files derived from public datasets keep the terms of their sources, among them **CC BY 4.0** for the coding data; see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). To cite this work, use [`CITATION.cff`](CITATION.cff) or the "Cite this repository" button on GitHub.
 
-An AI assistant (Claude, Anthropic) was used to develop the code, the analysis and the documentation.
+
